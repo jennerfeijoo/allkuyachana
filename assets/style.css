@@ -333,3 +333,59 @@ input[type=search]{width:100%;min-width:0;background:white;border:1px solid #afc
  details::details-content{content-visibility:visible}
  .scrolltable{overflow:visible}
 }
+
+/* Selector de idioma y bibliografía */
+.actions{gap:10px}
+.language,.language[open]{position:relative;padding:0;border:0}
+.language summary{gap:4px;padding:9px 5px;font-size:15px;letter-spacing:0;border-radius:8px}
+.language summary:after{display:none}
+.language summary .icon{width:15px}
+.language[open] summary .icon{transform:rotate(180deg)}
+.language div{position:absolute;top:calc(100% + 10px);right:0;width:165px;background:white;border-radius:16px;border:1px solid var(--line);box-shadow:0 10px 38px #0e2d4924;padding:8px}
+.language a{display:block;font-size:16px;font-weight:650;padding:9px 14px;border-radius:9px}
+.language a[aria-current]{background:var(--pale);color:var(--dark)}
+.language a[aria-current]:after{content:"✓";float:right}
+.language a:hover,.language summary:hover{background:#edf6fb}
+.chapters{display:flex;flex-wrap:wrap;gap:12px 25px;margin:26px 0}
+.chapters a{font-weight:760}
+.prose .sources{list-style:none;padding:0;margin:20px 0}
+.prose .sources li{padding:16px 0;margin:0;border-bottom:1px solid var(--line)}
+.sources li:target{background:#fff1df;box-shadow:0 0 0 8px #fff1df;border-radius:4px}
+.sources cite{font-weight:720;color:var(--ink)}
+.prose .sources a.record{color:var(--body);text-decoration:none}
+.prose .sources a.record:hover{text-decoration:underline}
+.sources .record a{font-weight:650}
+html:not([lang=es]) .hero h1{font-size:clamp(54px,5.55vw,83px)}
+html[lang=da] .hero h1{font-size:clamp(55px,5.85vw,88px)}
+@media(min-width:1041px) and (max-width:1180px){
+  nav{gap:14px}
+  .bar{gap:10px}
+  .actions{gap:4px}
+  .btn.small{padding:11px 16px}
+}
+@media(max-width:1040px){
+  html:not([lang=es]) .hero h1{font-size:5.7vw}
+  .actions{gap:5px}
+}
+@media(max-width:740px){
+  html:not([lang=es]) .hero h1{font-size:clamp(39px,10.6vw,59px)}
+  .actions{gap:0}
+  .language summary{font-size:14px;padding-inline:4px}
+  .language div{right:-55px}
+  .action .round{flex:none}
+  .prose .sources li{font-size:16px}
+}
+@media(max-width:500px){
+  html:not([lang=es]) .topics .section-title .link{font-size:14px}
+  html:not([lang=es]) .topics .section-title .link:before{display:none}
+  html:not([lang=es]) .topics .section-title h2{font-size:clamp(21px,5.6vw,25px)}
+  .bar{gap:4px}
+  .actions .round{width:39px}
+}
+@media(max-width:380px){
+  .brand{font-size:18px;gap:3px}
+  .actions .round{width:34px}
+  .language summary{font-size:13px;gap:2px}
+  html:not([lang=es]) .hero h1{font-size:10.7vw}
+  .ctas .btn{font-size:13px;gap:5px;padding-inline:11px}
+}

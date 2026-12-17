@@ -1,0 +1,3006 @@
+{
+ "labels": {
+  "Afganistán": [
+   "Afghanistan",
+   "Afghanistan"
+  ],
+  "Alemania": [
+   "Germany",
+   "Tyskland"
+  ],
+  "Alemania, Suiza": [
+   "Germany, Switzerland",
+   "Tyskland, Schweiz"
+  ],
+  "Argentina": [
+   "Argentina",
+   "Argentina"
+  ],
+  "Australia": [
+   "Australia",
+   "Australien"
+  ],
+  "Austria": [
+   "Austria",
+   "Østrig"
+  ],
+  "Bosnia Y Herzegovina": [
+   "Bosnia and Herzegovina",
+   "Bosnien-Hercegovina"
+  ],
+  "Bosnia Y Herzegovina, Croacia": [
+   "Bosnia and Herzegovina, Croatia",
+   "Bosnien-Hercegovina, Kroatien"
+  ],
+  "Brasil": [
+   "Brazil",
+   "Brasilien"
+  ],
+  "Bélgica": [
+   "Belgium",
+   "Belgien"
+  ],
+  "Bélgica, Francia": [
+   "Belgium, France",
+   "Belgien, Frankrig"
+  ],
+  "Canadá": [
+   "Canada",
+   "Canada"
+  ],
+  "Checoslovaquia": [
+   "Czechoslovakia",
+   "Tjekkoslovakiet"
+  ],
+  "China": [
+   "China",
+   "Kina"
+  ],
+  "Corea (República De)": [
+   "Republic of Korea",
+   "Sydkorea"
+  ],
+  "Croacia": [
+   "Croatia",
+   "Kroatien"
+  ],
+  "Cuba": [
+   "Cuba",
+   "Cuba"
+  ],
+  "Cuenca Mediterránea Central": [
+   "Central Mediterranean Basin",
+   "Det centrale Middelhavsområde"
+  ],
+  "Dinamarca": [
+   "Denmark",
+   "Danmark"
+  ],
+  "Dinamarca, Suecia": [
+   "Denmark, Sweden",
+   "Danmark, Sverige"
+  ],
+  "Eslovaquia": [
+   "Slovakia",
+   "Slovakiet"
+  ],
+  "Eslovenia": [
+   "Slovenia",
+   "Slovenien"
+  ],
+  "España": [
+   "Spain",
+   "Spanien"
+  ],
+  "Estados Unidos": [
+   "United States",
+   "USA"
+  ],
+  "Finlandia": [
+   "Finland",
+   "Finland"
+  ],
+  "Francia": [
+   "France",
+   "Frankrig"
+  ],
+  "Grecia": [
+   "Greece",
+   "Grækenland"
+  ],
+  "Groenlandia": [
+   "Greenland",
+   "Grønland"
+  ],
+  "Hungría": [
+   "Hungary",
+   "Ungarn"
+  ],
+  "Irlanda": [
+   "Ireland",
+   "Irland"
+  ],
+  "Islandia": [
+   "Iceland",
+   "Island"
+  ],
+  "Israel": [
+   "Israel",
+   "Israel"
+  ],
+  "Italia": [
+   "Italy",
+   "Italien"
+  ],
+  "Japón": [
+   "Japan",
+   "Japan"
+  ],
+  "Macedonia Del Norte, Serbia": [
+   "North Macedonia, Serbia",
+   "Nordmakedonien, Serbien"
+  ],
+  "Madagascar": [
+   "Madagascar",
+   "Madagaskar"
+  ],
+  "Mali": [
+   "Mali",
+   "Mali"
+  ],
+  "Malta": [
+   "Malta",
+   "Malta"
+  ],
+  "Marruecos": [
+   "Morocco",
+   "Marokko"
+  ],
+  "Medio Oriente": [
+   "Middle East",
+   "Mellemøsten"
+  ],
+  "Montenegro": [
+   "Montenegro",
+   "Montenegro"
+  ],
+  "México": [
+   "Mexico",
+   "Mexico"
+  ],
+  "Norte De Rusia, Siberia": [
+   "Northern Russia, Siberia",
+   "Det nordlige Rusland, Sibirien"
+  ],
+  "Noruega": [
+   "Norway",
+   "Norge"
+  ],
+  "Países Bajos": [
+   "Netherlands",
+   "Nederlandene"
+  ],
+  "Perú": [
+   "Peru",
+   "Peru"
+  ],
+  "Polonia": [
+   "Poland",
+   "Polen"
+  ],
+  "Portugal": [
+   "Portugal",
+   "Portugal"
+  ],
+  "Reino Unido": [
+   "United Kingdom",
+   "Storbritannien"
+  ],
+  "República Checa": [
+   "Czech Republic",
+   "Tjekkiet"
+  ],
+  "Rumanía": [
+   "Romania",
+   "Rumænien"
+  ],
+  "Rusia (Federación De)": [
+   "Russia",
+   "Rusland"
+  ],
+  "Serbia": [
+   "Serbia",
+   "Serbien"
+  ],
+  "Sudáfrica": [
+   "South Africa",
+   "Sydafrika"
+  ],
+  "Suecia": [
+   "Sweden",
+   "Sverige"
+  ],
+  "Suiza": [
+   "Switzerland",
+   "Schweiz"
+  ],
+  "Tailandia": [
+   "Thailand",
+   "Thailand"
+  ],
+  "Taiwán": [
+   "Taiwan",
+   "Taiwan"
+  ],
+  "Turquía": [
+   "Türkiye",
+   "Tyrkiet"
+  ],
+  "Tíbet (China)": [
+   "Tibet (China)",
+   "Tibet (Kina)"
+  ],
+  "Uruguay": [
+   "Uruguay",
+   "Uruguay"
+  ],
+  "África Central": [
+   "Central Africa",
+   "Centralafrika"
+  ],
+  "1.1 Bichons": [
+   "Bichons",
+   "Bichoner"
+  ],
+  "1.1 Perros tipo sabueso de talla grande": [
+   "Large scent hounds",
+   "Store støvere"
+  ],
+  "1.1 Pinscher": [
+   "Pinscher",
+   "Pinschere"
+  ],
+  "1.1 Tipo Braco": [
+   "Braque type",
+   "Kontinentale hønsehunde"
+  ],
+  "1.2 Coton de Tuléar": [
+   "Coton de Tuléar",
+   "Coton de Tuléar"
+  ],
+  "1.2 Perros tipo sabueso de talla mediana": [
+   "Medium-sized scent hounds",
+   "Mellemstore støvere"
+  ],
+  "1.2 Schnauzer": [
+   "Schnauzer",
+   "Schnauzere"
+  ],
+  "1.2 Tipo «Spaniel»": [
+   "Spaniel type",
+   "Spanieltypen"
+  ],
+  "1.3 Perros tipo sabueso de talla pequeña": [
+   "Small scent hounds",
+   "Små støvere"
+  ],
+  "1.3 Petit chien lion": [
+   "Löwchen",
+   "Løvehund"
+  ],
+  "1.3 Smoushond": [
+   "Smoushond",
+   "Smoushond"
+  ],
+  "1.3 Tipo Grifón": [
+   "Griffon type",
+   "Griffontypen"
+  ],
+  "1.4 Tchiorny Terrier": [
+   "Black Russian Terrier",
+   "Sort russisk terrier"
+  ],
+  "2.1 Pointer": [
+   "Pointers",
+   "Pointere"
+  ],
+  "2.1 Tipo dogo": [
+   "Mastiff type",
+   "Mastifftypen"
+  ],
+  "2.2 Setter": [
+   "Setters",
+   "Settere"
+  ],
+  "2.2 Tipo montaña": [
+   "Mountain type",
+   "Bjerghunde"
+  ],
+  "3.1 Grifones": [
+   "Griffons",
+   "Griffoner"
+  ],
+  "3.2 Petit Brabançon": [
+   "Petit Brabançon",
+   "Petit Brabançon"
+  ],
+  "Caniche": [
+   "Poodle",
+   "Pudler"
+  ],
+  "Chihuahueno": [
+   "Chihuahua",
+   "Chihuahua"
+  ],
+  "Kromfohrländer": [
+   "Kromfohrländer",
+   "Kromfohrländer"
+  ],
+  "Lebreles de pelo corto": [
+   "Short-haired sighthounds",
+   "Korthårede mynder"
+  ],
+  "Lebreles de pelo duro": [
+   "Wire-haired sighthounds",
+   "Ruhårede mynder"
+  ],
+  "Lebreles de pelo largo u ondulado": [
+   "Long-haired or fringed sighthounds",
+   "Langhårede mynder"
+  ],
+  "Molosoides de talla pequeña": [
+   "Small molossoids",
+   "Små molosser"
+  ],
+  "Perros boyeros (excepto perros boyeros suizos)": [
+   "Cattle dogs other than Swiss cattle dogs",
+   "Kvæghunde undtagen schweiziske kvæghunde"
+  ],
+  "Perros cobradores de caza": [
+   "Retrievers",
+   "Apporterende hunde"
+  ],
+  "Perros de agua": [
+   "Water dogs",
+   "Vandhunde"
+  ],
+  "Perros de pastor": [
+   "Sheepdogs",
+   "Hyrdehunde"
+  ],
+  "Perros de rastro": [
+   "Leash hounds",
+   "Schweisshunde"
+  ],
+  "Perros levantadores de caza": [
+   "Flushing dogs",
+   "Stødende hunde"
+  ],
+  "Perros nórdicos de cacería": [
+   "Nordic hunting dogs",
+   "Nordiske jagthunde"
+  ],
+  "Perros nórdicos de guarda y pastoreo": [
+   "Nordic watchdogs and herders",
+   "Nordiske vagt- og hyrdehunde"
+  ],
+  "Perros nórdicos de trineo": [
+   "Nordic sledge dogs",
+   "Nordiske slædehunde"
+  ],
+  "Perros sin pelo": [
+   "Hairless dogs",
+   "Hårløse hunde"
+  ],
+  "Perros tibetanos": [
+   "Tibetan breeds",
+   "Tibetanske racer"
+  ],
+  "Perros tipo montaña y boyeros suizos": [
+   "Swiss mountain and cattle dogs",
+   "Schweiziske sennenhunde"
+  ],
+  "Razas semejantes": [
+   "Related breeds",
+   "Beslægtede racer"
+  ],
+  "Spaniel continental enano y otros": [
+   "Continental Toy Spaniels and others",
+   "Kontinentale dværgspaniels og andre"
+  ],
+  "Spaniels ingleses de compañía": [
+   "English Toy Spaniels",
+   "Engelske dværgspaniels"
+  ],
+  "Spaniels japoneses y pekineses": [
+   "Japanese Chin and Pekingese",
+   "Japan chin og pekingeser"
+  ],
+  "Spitz asiáticos y razas semejantes": [
+   "Asian Spitz and related breeds",
+   "Asiatiske spidshunde og beslægtede racer"
+  ],
+  "Spitz europeos": [
+   "European Spitz",
+   "Europæiske spidshunde"
+  ],
+  "Teckels": [
+   "Dachshunds",
+   "Gravhunde"
+  ],
+  "Terriers de compañía": [
+   "Toy terriers",
+   "Dværgterriere"
+  ],
+  "Terriers de talla grande y media": [
+   "Large and medium-sized terriers",
+   "Store og mellemstore terriere"
+  ],
+  "Terriers de talla pequeña": [
+   "Small terriers",
+   "Små terriere"
+  ],
+  "Terriers de tipo bull": [
+   "Bull type terriers",
+   "Terriere af bulltypen"
+  ],
+  "Tipo primitivo": [
+   "Primitive type",
+   "Hunde af oprindelig type"
+  ],
+  "Tipo primitivo - Perros de caza": [
+   "Primitive hunting dogs",
+   "Jagthunde af oprindelig type"
+  ]
+ },
+ "names": {
+  "186": [
+   "Affenpinscher",
+   "Affenpinscher",
+   "Affenpinscher",
+   "",
+   "AFFENPINSCHER-186.html"
+  ],
+  "7": [
+   "Airedale Terrier",
+   "Airedale Terrier",
+   "Airedale Terrier",
+   "",
+   "AIREDALE-TERRIER-7.html"
+  ],
+  "255": [
+   "Akita",
+   "Akita",
+   "Akita",
+   "Akita Inu",
+   "AKITA-255.html"
+  ],
+  "344": [
+   "American Akita",
+   "American Akita",
+   "American Akita",
+   "",
+   "AMERICAN-AKITA-344.html"
+  ],
+  "303": [
+   "American Foxhound",
+   "American Foxhound",
+   "American Foxhound",
+   "",
+   "AMERICAN-FOXHOUND-303.html"
+  ],
+  "286": [
+   "American Staffordshire Terrier",
+   "Amerikansk Staffordshire Terrier",
+   "American Staffordshire Terrier",
+   "",
+   "AMERICAN-STAFFORDSHIRE-TERRIER-286.html"
+  ],
+  "281": [
+   "Old Danish Pointing Dog",
+   "Gammel Dansk Hønsehund",
+   "Gammel Dansk Hønsehund",
+   "",
+   "OLD-DANISH-POINTING-DOG-281.html"
+  ],
+  "16": [
+   "Old English Sheepdog",
+   "Old English Sheepdog",
+   "Old English Sheepdog",
+   "",
+   "OLD-ENGLISH-SHEEPDOG-16.html"
+  ],
+  "293": [
+   "Australian Kelpie",
+   "Australsk Kelpie",
+   "Australian Kelpie",
+   "",
+   "AUSTRALIAN-KELPIE-293.html"
+  ],
+  "8": [
+   "Australian Terrier",
+   "Australsk Terrier",
+   "Australian Terrier",
+   "",
+   "AUSTRALIAN-TERRIER-8.html"
+  ],
+  "307": [
+   "Azawakh",
+   "Azawakh",
+   "Azawakh",
+   "",
+   "AZAWAKH-307.html"
+  ],
+  "43": [
+   "Basenji",
+   "Basenji",
+   "Basenji",
+   "",
+   "BASENJI-43.html"
+  ],
+  "163": [
+   "Basset Hound",
+   "Basset Hound",
+   "Basset Hound",
+   "",
+   "BASSET-HOUND-163.html"
+  ],
+  "34": [
+   "Norman Artesien Basset",
+   "Basset Artesien Normand",
+   "Basset Artesien Normand",
+   "",
+   "NORMAN-ARTESIEN-BASSET-34.html"
+  ],
+  "35": [
+   "Blue Gascony Basset",
+   "Basset Bleu de Gascogne",
+   "Basset Bleu De Gascogne",
+   "",
+   "BLUE-GASCONY-BASSET-35.html"
+  ],
+  "36": [
+   "Basset Fauve De Bretagne",
+   "Basset Fauve de Bretagne",
+   "Basset Fauve De Bretagne",
+   "",
+   "BASSET-FAUVE-DE-BRETAGNE-36.html"
+  ],
+  "161": [
+   "Beagle",
+   "Beagle",
+   "Beagle",
+   "",
+   "BEAGLE-161.html"
+  ],
+  "290": [
+   "Beagle Harrier",
+   "Beagle-Harrier",
+   "Beagle-Harrier",
+   "",
+   "BEAGLE-HARRIER-290.html"
+  ],
+  "9": [
+   "Bedlington Terrier",
+   "Bedlington Terrier",
+   "Bedlington Terrier",
+   "",
+   "BEDLINGTON-TERRIER-9.html"
+  ],
+  "215": [
+   "Bichon Frise",
+   "Bichon Frisé",
+   "Bichon A Poil Frise",
+   "",
+   "BICHON-FRISE-215.html"
+  ],
+  "250": [
+   "Havanese",
+   "Bichon Havanais",
+   "Bichon Havanais",
+   "",
+   "HAVANESE-250.html"
+  ],
+  "25": [
+   "Billy",
+   "Billy",
+   "Billy",
+   "",
+   "BILLY-25.html"
+  ],
+  "196": [
+   "Bolognese",
+   "Bolognese",
+   "Bolognese",
+   "",
+   "BOLOGNESE-196.html"
+  ],
+  "297": [
+   "Border Collie",
+   "Border Collie",
+   "Border Collie",
+   "",
+   "BORDER-COLLIE-297.html"
+  ],
+  "10": [
+   "Border Terrier",
+   "Border Terrier",
+   "Border Terrier",
+   "",
+   "BORDER-TERRIER-10.html"
+  ],
+  "193": [
+   "Borzoi - Russian Hunting Sighthound",
+   "Borzoi",
+   "Russkaya Psovaya Borzaya",
+   "",
+   "BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html"
+  ],
+  "140": [
+   "Boston Terrier",
+   "Boston Terrier",
+   "Boston Terrier",
+   "",
+   "BOSTON-TERRIER-140.html"
+  ],
+  "144": [
+   "Boxer",
+   "Boxer",
+   "Deutscher Boxer",
+   "",
+   "BOXER-144.html"
+  ],
+  "287": [
+   "Australian Cattle Dog",
+   "Australsk Cattledog",
+   "Australian Cattle Dog",
+   "",
+   "AUSTRALIAN-CATTLE-DOG-287.html"
+  ],
+  "191": [
+   "Bouvier Des Flandres",
+   "Bouvier des Flandres",
+   "Bouvier Des Flandres-Vlaamse Koehond",
+   "",
+   "BOUVIER-DES-FLANDRES-191.html"
+  ],
+  "171": [
+   "Bouvier Des Ardennes",
+   "Bouvier des Ardennes",
+   "Bouvier Des Ardennes",
+   "",
+   "BOUVIER-DES-ARDENNES-171.html"
+  ],
+  "45": [
+   "Bernese Mountain Dog",
+   "Berner Sennenhund",
+   "Berner Sennenhund",
+   "",
+   "BERNESE-MOUNTAIN-DOG-45.html"
+  ],
+  "119": [
+   "German Short- Haired Pointing Dog",
+   "Korthåret Hønsehund",
+   "Deutsch Kurzhaar",
+   "",
+   "GERMAN-SHORT-HAIRED-POINTING-DOG-119.html"
+  ],
+  "180": [
+   "Auvergne Pointer",
+   "Braque d'Auvergne",
+   "Braque D'Auvergne",
+   "",
+   "AUVERGNE-POINTER-180.html"
+  ],
+  "177": [
+   "Ariege Pointing Dog",
+   "Braque de l'Ariege",
+   "Braque De L'Ariège",
+   "",
+   "ARIEGE-POINTING-DOG-177.html"
+  ],
+  "179": [
+   "Bourbonnais Pointing Dog",
+   "Braque du Bourbonnais",
+   "Braque Du Bourbonnais",
+   "",
+   "BOURBONNAIS-POINTING-DOG-179.html"
+  ],
+  "320": [
+   "Wirehaired Slovakian Pointer",
+   "Slovakisk Ruhår",
+   "Slovenský Hrubosrstý Stavac (Ohar)",
+   "",
+   "WIREHAIRED-SLOVAKIAN-POINTER-320.html"
+  ],
+  "133": [
+   "French Pointing Dog - Gascogne Type",
+   "Braque Français Gascogne",
+   "Braque Français - Type Gascogne",
+   "",
+   "FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html"
+  ],
+  "134": [
+   "French Pointing Dog - Pyrenean Type",
+   "Braque Français Pyrénées",
+   "Braque Français - Type Pyrenees",
+   "",
+   "FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html"
+  ],
+  "57": [
+   "Hungarian Short-Haired Pointer (Vizsla",
+   "Vizsla",
+   "Rövidszörü Magyar Vizsla",
+   "",
+   "HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html"
+  ],
+  "239": [
+   "Hungarian Wire-Haired Pointer",
+   "Vizsla",
+   "Drótzörü Magyar Vizsla",
+   "",
+   "HUNGARIAN-WIRE-HAIRED-POINTER-239.html"
+  ],
+  "202": [
+   "Italian Pointing Dog",
+   "Bracco Italiano",
+   "Bracco Italiano",
+   "",
+   "ITALIAN-POINTING-DOG-202.html"
+  ],
+  "115": [
+   "Saint Germain Pointer",
+   "Braque Saint-Germain",
+   "Braque Saint-Germain",
+   "",
+   "SAINT-GERMAIN-POINTER-115.html"
+  ],
+  "19": [
+   "Briquet Griffon Vendeen",
+   "Briquet Griffon Vendéen",
+   "Briquet Griffon Vendeen",
+   "",
+   "BRIQUET-GRIFFON-VENDEEN-19.html"
+  ],
+  "315": [
+   "Broholmer",
+   "Broholmer",
+   "Broholmer",
+   "",
+   "BROHOLMER-315.html"
+  ],
+  "237": [
+   "Norwegian Buhund",
+   "Norsk Buhund",
+   "Norsk Buhund",
+   "",
+   "NORWEGIAN-BUHUND-237.html"
+  ],
+  "11": [
+   "Bull Terrier",
+   "Bull Terrier",
+   "Bull Terrier",
+   "",
+   "BULL-TERRIER-11.html"
+  ],
+  "359": [
+   "Miniature Bull Terrier",
+   "Bull Terrier",
+   "Miniature Bull Terrier",
+   "",
+   "MINIATURE-BULL-TERRIER-359.html"
+  ],
+  "149": [
+   "Bulldog",
+   "Engelsk Bulldog",
+   "Bulldog",
+   "",
+   "BULLDOG-149.html"
+  ],
+  "374": [
+   "Brazilian Campeiro Bulldog",
+   "Buldogue Campeiro",
+   "Buldogue Campeiro",
+   "",
+   "BRAZILIAN-CAMPEIRO-BULLDOG-374.html"
+  ],
+  "369": [
+   "Continental Bulldog",
+   "Continental Bulldog",
+   "Continental Bulldog",
+   "",
+   "CONTINENTAL-BULLDOG-369.html"
+  ],
+  "101": [
+   "French Bulldog",
+   "Fransk Bulldog",
+   "Bouledogue Français",
+   "",
+   "FRENCH-BULLDOG-101.html"
+  ],
+  "157": [
+   "Bullmastiff",
+   "Bullmastiff",
+   "Bullmastiff",
+   "",
+   "BULLMASTIFF-157.html"
+  ],
+  "249": [
+   "Majorca Mastiff",
+   "Mallorca Mastiff/Ca de Bou",
+   "Perro Dogo Mallorquín",
+   "",
+   "MAJORCA-MASTIFF-249.html"
+  ],
+  "4": [
+   "Cairn Terrier",
+   "Cairn Terrier",
+   "Cairn Terrier",
+   "",
+   "CAIRN-TERRIER-4.html"
+  ],
+  "273": [
+   "Canaan Dog",
+   "Canaan Hund",
+   "Canaan Dog",
+   "",
+   "CANAAN-DOG-273.html"
+  ],
+  "343": [
+   "Italian Cane Corso",
+   "Cane Corso Italiano",
+   "Cane Corso Italiano",
+   "",
+   "ITALIAN-CANE-CORSO-343.html"
+  ],
+  "172": [
+   "Poodle",
+   "Pudel",
+   "Caniche",
+   "",
+   "POODLE-172.html"
+  ],
+  "136": [
+   "Cavalier King Charles Spaniel",
+   "Cavalier King Charles Spaniel",
+   "Cavalier King Charles Spaniel",
+   "",
+   "CAVALIER-KING-CHARLES-SPANIEL-136.html"
+  ],
+  "242": [
+   "Norwegian Elkhound Grey",
+   "Norsk Elghund",
+   "Norsk Elghund Grå",
+   "",
+   "NORWEGIAN-ELKHOUND-GREY-242.html"
+  ],
+  "268": [
+   "Norwegian Elkhound Black",
+   "Norsk Elghund",
+   "Norsk Elghund Sort",
+   "",
+   "NORWEGIAN-ELKHOUND-BLACK-268.html"
+  ],
+  "263": [
+   "Chesapeake Bay Retriever",
+   "Chesapeake Bay Retriever",
+   "Chesapeake Bay Retriever",
+   "",
+   "CHESAPEAKE-BAY-RETRIEVER-263.html"
+  ],
+  "84": [
+   "Bloodhound",
+   "Blodhund",
+   "Chien De Saint Hubert",
+   "",
+   "BLOODHOUND-84.html"
+  ],
+  "218": [
+   "Chihuahua",
+   "Chihuahua",
+   "Chihuahueño",
+   "",
+   "CHIHUAHUA-218.html"
+  ],
+  "205": [
+   "Chow Chow",
+   "Chow Chow",
+   "Chow Chow",
+   "",
+   "CHOW-CHOW-205.html"
+  ],
+  "353": [
+   "Cimarrón Uruguayo",
+   "Cimarrón Uruguayo",
+   "Cimarrón Uruguayo",
+   "",
+   "CIMARRON-URUGUAYO-353.html"
+  ],
+  "199": [
+   "Cirneco Dell'Etna",
+   "Cirneco dell'Etna",
+   "Cirneco Dell'Etna",
+   "",
+   "CIRNECO-DELL-ETNA-199.html"
+  ],
+  "109": [
+   "Clumber Spaniel",
+   "Clumber Spaniel",
+   "Clumber Spaniel",
+   "",
+   "CLUMBER-SPANIEL-109.html"
+  ],
+  "121": [
+   "Flat Coated Retriever",
+   "Flat Coated Retriever",
+   "Flat Coated Retriever",
+   "",
+   "FLAT-COATED-RETRIEVER-121.html"
+  ],
+  "110": [
+   "Curly Coated Retriever",
+   "Curly Coated Retriever",
+   "Curly Coated Retriever",
+   "",
+   "CURLY-COATED-RETRIEVER-110.html"
+  ],
+  "167": [
+   "American Cocker Spaniel",
+   "Amerikansk Cocker Spaniel",
+   "American Cocker Spaniel",
+   "",
+   "AMERICAN-COCKER-SPANIEL-167.html"
+  ],
+  "5": [
+   "English Cocker Spaniel",
+   "Engelsk Cocker Spaniel",
+   "English Cocker Spaniel",
+   "",
+   "ENGLISH-COCKER-SPANIEL-5.html"
+  ],
+  "271": [
+   "Bearded Collie",
+   "Bearded Collie",
+   "Bearded Collie",
+   "",
+   "BEARDED-COLLIE-271.html"
+  ],
+  "296": [
+   "Collie Smooth",
+   "Collie",
+   "Collie Smooth",
+   "",
+   "COLLIE-SMOOTH-296.html"
+  ],
+  "156": [
+   "Collie Rough",
+   "Collie",
+   "Collie Rough",
+   "",
+   "COLLIE-ROUGH-156.html"
+  ],
+  "283": [
+   "Coton De Tulear",
+   "Coton de Tulear",
+   "Coton De Tulear",
+   "",
+   "COTON-DE-TULEAR-283.html"
+  ],
+  "254": [
+   "Alpine Dachsbracke",
+   "Alpenländische Dachsbracke",
+   "Alpenländische Dachsbracke",
+   "",
+   "ALPINE-DACHSBRACKE-254.html"
+  ],
+  "168": [
+   "Dandie Dinmont Terrier",
+   "Dandie Dinmont Terrier",
+   "Dandie Dinmont Terrier",
+   "",
+   "DANDIE-DINMONT-TERRIER-168.html"
+  ],
+  "117": [
+   "Deutsch Langhaar",
+   "Tysk Langhår",
+   "Deutsch Langhaar",
+   "",
+   "DEUTSCH-LANGHAAR-117.html"
+  ],
+  "143": [
+   "Dobermann",
+   "Dobermann",
+   "Dobermann",
+   "",
+   "DOBERMANN-143.html"
+  ],
+  "292": [
+   "Dogo Argentino",
+   "Dogo Argentino",
+   "Dogo Argentino",
+   "",
+   "DOGO-ARGENTINO-292.html"
+  ],
+  "116": [
+   "Dogue De Bordeaux",
+   "Dogue de Bordeaux",
+   "Dogue De Bordeaux",
+   "",
+   "DOGUE-DE-BORDEAUX-116.html"
+  ],
+  "230": [
+   "Tibetan Mastiff",
+   "Tibetansk Mastiff",
+   "Do-Khyi",
+   "",
+   "TIBETAN-MASTIFF-230.html"
+  ],
+  "153": [
+   "Dalmatian",
+   "Dalmatiner",
+   "Dalmatinski Pas",
+   "",
+   "DALMATIAN-153.html"
+  ],
+  "165": [
+   "Italian Spinone",
+   "Spinone",
+   "Spinone Italiano",
+   "",
+   "ITALIAN-SPINONE-165.html"
+  ],
+  "291": [
+   "Eurasian",
+   "Eurasier",
+   "Eurasier",
+   "",
+   "EURASIAN-291.html"
+  ],
+  "123": [
+   "Field Spaniel",
+   "Field Spaniel",
+   "Field Spaniel",
+   "",
+   "FIELD-SPANIEL-123.html"
+  ],
+  "225": [
+   "Fila Brasileiro",
+   "Fila Brasileiro",
+   "Fila Brasileiro",
+   "",
+   "FILA-BRASILEIRO-225.html"
+  ],
+  "340": [
+   "Saint Miguel Cattle Dog",
+   "Cao Fila de Sao Miguel",
+   "Cão Fila De São Miguel",
+   "",
+   "SAINT-MIGUEL-CATTLE-DOG-340.html"
+  ],
+  "169": [
+   "Fox Terrier (Wire)",
+   "Fox Terrier",
+   "Fox Terrier (Wire)",
+   "",
+   "FOX-TERRIER-WIRE-169.html"
+  ],
+  "12": [
+   "Fox Terrier (Smooth)",
+   "Fox Terrier",
+   "Fox Terrier (Smooth)",
+   "",
+   "FOX-TERRIER-SMOOTH-12.html"
+  ],
+  "159": [
+   "English Foxhound",
+   "Engelsk Foxhound",
+   "English Foxhound",
+   "",
+   "ENGLISH-FOXHOUND-159.html"
+  ],
+  "285": [
+   "Spanish Greyhound",
+   "Galgo Espanol",
+   "Galgo Español",
+   "",
+   "SPANISH-GREYHOUND-285.html"
+  ],
+  "21": [
+   "Gascon Saintongeois",
+   "Gascon Saintongeois",
+   "Gascon Saintongeois",
+   "",
+   "GASCON-SAINTONGEOIS-21.html"
+  ],
+  "111": [
+   "Golden Retriever",
+   "Golden Retriever",
+   "Golden Retriever",
+   "",
+   "GOLDEN-RETRIEVER-111.html"
+  ],
+  "354": [
+   "Polish Hunting Dog",
+   "Polsk Støver",
+   "Gonczy Polski",
+   "",
+   "POLISH-HUNTING-DOG-354.html"
+  ],
+  "6": [
+   "Gordon Setter",
+   "Gordon Setter",
+   "Gordon Setter",
+   "",
+   "GORDON-SETTER-6.html"
+  ],
+  "33": [
+   "Grand Basset Griffon Vendeen",
+   "Grand Basset Griffon Vendéen",
+   "Grand Basset Griffon Vendeen",
+   "",
+   "GRAND-BASSET-GRIFFON-VENDEEN-33.html"
+  ],
+  "58": [
+   "Great Swiss Mountain Dog",
+   "Grosser Schweizer Sennenhund",
+   "Grosser Schweizer Sennenhund",
+   "",
+   "GREAT-SWISS-MOUNTAIN-DOG-58.html"
+  ],
+  "235": [
+   "Great Dane",
+   "Grand Danois",
+   "Deutsche Dogge",
+   "",
+   "GREAT-DANE-235.html"
+  ],
+  "282": [
+   "Grand Griffon Vendeen",
+   "Grand Griffon Vendéen",
+   "Grand Griffon Vendeen",
+   "",
+   "GRAND-GRIFFON-VENDEEN-282.html"
+  ],
+  "118": [
+   "Large Munsterlander",
+   "Grosser Münsterländer",
+   "Grosser Münsterländer Vorstehhund",
+   "",
+   "LARGE-MUNSTERLANDER-118.html"
+  ],
+  "324": [
+   "Great Anglo-French White & Orange Hound",
+   "Grand Anglo-Français Blanc et Orange",
+   "Grand Anglo-Français Blanc Et Orange",
+   "",
+   "GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html"
+  ],
+  "323": [
+   "Great Anglo-French White And Black Hound",
+   "Grand Anglo-Français Blanc et Noir",
+   "Grand Anglo-Français Blanc Et Noir",
+   "",
+   "GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html"
+  ],
+  "322": [
+   "Great Anglo-French Tricolour Hound",
+   "Grand Anglo-Français Tricolore",
+   "Grand Anglo-Français Tricolore",
+   "",
+   "GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html"
+  ],
+  "22": [
+   "Great Gascony Blue",
+   "Grand Bleu de Gascogne",
+   "Grand Bleu De Gascogne",
+   "",
+   "GREAT-GASCONY-BLUE-22.html"
+  ],
+  "158": [
+   "Greyhound",
+   "Greyhound",
+   "Greyhound",
+   "",
+   "GREYHOUND-158.html"
+  ],
+  "81": [
+   "Griffon Belge",
+   "Griffon Belge",
+   "Griffon Belge",
+   "",
+   "GRIFFON-BELGE-81.html"
+  ],
+  "80": [
+   "Griffon Bruxellois",
+   "Griffon Bruxellois",
+   "Griffon Bruxellois",
+   "",
+   "GRIFFON-BRUXELLOIS-80.html"
+  ],
+  "32": [
+   "Blue Gascony Griffon",
+   "Griffon Bleu de Gascogne",
+   "Griffon Bleu De Gascogne",
+   "",
+   "BLUE-GASCONY-GRIFFON-32.html"
+  ],
+  "245": [
+   "Bohemian Wire-Haired Pointing Griffon",
+   "Tjekkisk Ruhåret Hønsehund",
+   "Ceský Fousek",
+   "",
+   "BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html"
+  ],
+  "107": [
+   "Wire-Haired Pointing Griffon Korthals",
+   "Griffon Korthals",
+   "Griffon A Poil Dur Korthals",
+   "",
+   "WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html"
+  ],
+  "17": [
+   "Griffon Nivernais",
+   "Griffon Nivernais",
+   "Griffon Nivernais",
+   "",
+   "GRIFFON-NIVERNAIS-17.html"
+  ],
+  "66": [
+   "Fawn Brittany Griffon",
+   "Griffon Fauve de Bretagne",
+   "Griffon Fauve De Bretagne",
+   "",
+   "FAWN-BRITTANY-GRIFFON-66.html"
+  ],
+  "295": [
+   "Harrier",
+   "Harrier",
+   "Harrier",
+   "",
+   "HARRIER-295.html"
+  ],
+  "261": [
+   "Hokkaido",
+   "Hokkaido",
+   "Hokkaido",
+   "",
+   "HOKKAIDO-261.html"
+  ],
+  "190": [
+   "Hovawart",
+   "Hovawart",
+   "Hovawart",
+   "",
+   "HOVAWART-190.html"
+  ],
+  "270": [
+   "Siberian Husky",
+   "Siberian Husky",
+   "Siberian Husky",
+   "",
+   "SIBERIAN-HUSKY-270.html"
+  ],
+  "317": [
+   "Kai",
+   "Kai",
+   "Kai",
+   "",
+   "KAI-317.html"
+  ],
+  "372": [
+   "Kazakh Tazy",
+   "Kazakh Tazy",
+   "Kazakh Tazy",
+   "",
+   "KAZAKH-TAZY-372.html"
+  ],
+  "3": [
+   "Kerry Blue Terrier",
+   "Kerry Blue Terrier",
+   "Kerry Blue Terrier",
+   "",
+   "KERRY-BLUE-TERRIER-3.html"
+  ],
+  "128": [
+   "King Charles Spaniel",
+   "King Charles Spaniel",
+   "King Charles Spaniel",
+   "",
+   "KING-CHARLES-SPANIEL-128.html"
+  ],
+  "318": [
+   "Kishu",
+   "Kishu",
+   "Kishu",
+   "",
+   "KISHU-318.html"
+  ],
+  "53": [
+   "Komondor",
+   "Komondor",
+   "Komondor",
+   "",
+   "KOMONDOR-53.html"
+  ],
+  "334": [
+   "Korea Jindo Dog",
+   "Korea Jindo Dog",
+   "Korea Jindo Dog",
+   "",
+   "KOREA-JINDO-DOG-334.html"
+  ],
+  "192": [
+   "Kromfohrländer",
+   "Kromfohrländer",
+   "Kromfohrländer",
+   "",
+   "KROMFOHRLANDER-192.html"
+  ],
+  "54": [
+   "Kuvasz",
+   "Kuvasz",
+   "Kuvasz",
+   "",
+   "KUVASZ-54.html"
+  ],
+  "122": [
+   "Labrador Retriever",
+   "Labrador Retriever",
+   "Labrador Retriever",
+   "",
+   "LABRADOR-RETRIEVER-122.html"
+  ],
+  "306": [
+   "West Siberian Laika",
+   "Vestsibirisk Lajka",
+   "Zapadno-Sibirskaïa Laïka",
+   "",
+   "WEST-SIBERIAN-LAIKA-306.html"
+  ],
+  "305": [
+   "East Siberian Laika",
+   "Østsibirisk Lajka",
+   "Vostotchno-Sibirskaïa Laïka",
+   "",
+   "EAST-SIBERIAN-LAIKA-305.html"
+  ],
+  "365": [
+   "Yakutian Laika",
+   "Yakutskaya Laika",
+   "Yakutskaya Laika",
+   "",
+   "YAKUTIAN-LAIKA-365.html"
+  ],
+  "304": [
+   "Russian-European Laika",
+   "Russisk-Europæisk Lajka",
+   "Russko-Evropeïskaïa Laïka",
+   "",
+   "RUSSIAN-EUROPEAN-LAIKA-304.html"
+  ],
+  "70": [
+   "Lakeland Terrier",
+   "Lakeland Terrier",
+   "Lakeland Terrier",
+   "",
+   "LAKELAND-TERRIER-70.html"
+  ],
+  "360": [
+   "Lancashire Heeler",
+   "Lancashire Heeler",
+   "Lancashire Heeler",
+   "",
+   "LANCASHIRE-HEELER-360.html"
+  ],
+  "226": [
+   "Landseer (European Continental Type",
+   "Landseer",
+   "Landseer (Europäisch-Kontinentaler Typ)",
+   "",
+   "LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html"
+  ],
+  "228": [
+   "Afghan Hound",
+   "Afghansk Mynde",
+   "Afghan Hound",
+   "",
+   "AFGHAN-HOUND-228.html"
+  ],
+  "164": [
+   "Deerhound",
+   "Hjortehund",
+   "Deerhound",
+   "",
+   "DEERHOUND-164.html"
+  ],
+  "240": [
+   "Hungarian Greyhound",
+   "Magyar Agar",
+   "Magyar Agar",
+   "",
+   "HUNGARIAN-GREYHOUND-240.html"
+  ],
+  "160": [
+   "Irish Wolfhound",
+   "Irsk Ulvehund",
+   "Irish Wolfhound",
+   "",
+   "IRISH-WOLFHOUND-160.html"
+  ],
+  "333": [
+   "Polish Greyhound",
+   "Chart Polski",
+   "Chart Polski",
+   "",
+   "POLISH-GREYHOUND-333.html"
+  ],
+  "145": [
+   "Leonberger",
+   "Leonberger",
+   "Leonberger",
+   "",
+   "LEONBERGER-145.html"
+  ],
+  "227": [
+   "Lhasa Apso",
+   "Lhasa Apso",
+   "Lhasa Apso",
+   "",
+   "LHASA-APSO-227.html"
+  ],
+  "265": [
+   "Norwegian Lundehund",
+   "Norsk Lundehund",
+   "Norsk Lundehund",
+   "",
+   "NORWEGIAN-LUNDEHUND-265.html"
+  ],
+  "243": [
+   "Alaskan Malamute",
+   "Alaskan Malamute",
+   "Alaskan Malamute",
+   "",
+   "ALASKAN-MALAMUTE-243.html"
+  ],
+  "65": [
+   "Maltese",
+   "Malteser",
+   "Maltese",
+   "",
+   "MALTESE-65.html"
+  ],
+  "71": [
+   "Manchester Terrier",
+   "Manchester Terrier",
+   "Manchester Terrier",
+   "",
+   "MANCHESTER-TERRIER-71.html"
+  ],
+  "264": [
+   "Mastiff",
+   "Mastiff",
+   "Mastiff",
+   "",
+   "MASTIFF-264.html"
+  ],
+  "92": [
+   "Pyrenean Mastiff",
+   "Mastin de los Pirineos",
+   "Mastín Del Pirineo",
+   "",
+   "PYRENEAN-MASTIFF-92.html"
+  ],
+  "91": [
+   "Spanish Mastiff",
+   "Mastin Espanol",
+   "Mastín Español",
+   "",
+   "SPANISH-MASTIFF-91.html"
+  ],
+  "197": [
+   "Neapolitan Mastiff",
+   "Mastino Napoletano",
+   "Mastino Napoletano",
+   "",
+   "NEAPOLITAN-MASTIFF-197.html"
+  ],
+  "368": [
+   "Transmontano Mastiff",
+   "Cao de Gado Transmontano",
+   "Cão De Gado Transmontano",
+   "",
+   "TRANSMONTANO-MASTIFF-368.html"
+  ],
+  "238": [
+   "Mudi",
+   "Mudi",
+   "Mudi",
+   "",
+   "MUDI-238.html"
+  ],
+  "314": [
+   "Nederlandse Kooikerhondje",
+   "Hollandsk Kooikerhondje",
+   "Nederlandse Kooikerhondje",
+   "",
+   "NEDERLANDSE-KOOIKERHONDJE-314.html"
+  ],
+  "272": [
+   "Norfolk Terrier",
+   "Norfolk Terrier",
+   "Norfolk Terrier",
+   "",
+   "NORFOLK-TERRIER-272.html"
+  ],
+  "72": [
+   "Norwich Terrier",
+   "Norwich Terrier",
+   "Norwich Terrier",
+   "",
+   "NORWICH-TERRIER-72.html"
+  ],
+  "339": [
+   "Parson Russell Terrier",
+   "Parson Russell Terrier",
+   "Parson Russell Terrier",
+   "",
+   "PARSON-RUSSELL-TERRIER-339.html"
+  ],
+  "166": [
+   "German Shepherd Dog",
+   "Schæferhund",
+   "Deutscher Schäferhund",
+   "GSD",
+   "GERMAN-SHEPHERD-DOG-166.html"
+  ],
+  "351": [
+   "Australian Stumpy Tail Cattle Dog",
+   "Australian Stumpy Tail Cattle Dog",
+   "Australian Stumpy Tail Cattle Dog",
+   "",
+   "AUSTRALIAN-STUMPY-TAIL-CATTLE-DOG-351.html"
+  ],
+  "347": [
+   "White Swiss Shepherd Dog",
+   "Hvid Schweizisk Hyrdehund",
+   "Berger Blanc Suisse",
+   "",
+   "WHITE-SWISS-SHEPHERD-DOG-347.html"
+  ],
+  "44": [
+   "Beauce Sheepdog",
+   "Beauceron",
+   "Berger De Beauce",
+   "",
+   "BEAUCE-SHEEPDOG-44.html"
+  ],
+  "355": [
+   "Bosnian And Herzegovinian - Croatian Shepherd Dog",
+   "Tornjak",
+   "Tornjak",
+   "",
+   "BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html"
+  ],
+  "113": [
+   "Briard",
+   "Briard",
+   "Berger De Brie",
+   "",
+   "BRIARD-113.html"
+  ],
+  "278": [
+   "Karst Shepherd Dog",
+   "Karst Hyrdehund",
+   "Kraski Ovcar",
+   "",
+   "KARST-SHEPHERD-DOG-278.html"
+  ],
+  "138": [
+   "Pyrenean Sheepdog - Smooth Faced",
+   "Pyrenæisk Hyrdehund m/korthårshoved",
+   "Chien De Berger Des Pyrenees A Face Rase",
+   "",
+   "PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html"
+  ],
+  "378": [
+   "Macedonian Shepherd Dog Karaman",
+   "Macedonian Shepherd Dog Karaman",
+   "Macedonian Shepherd Dog Karaman",
+   "",
+   "MACEDONIAN-SHEPHERD-DOG-KARAMAN-378.html"
+  ],
+  "176": [
+   "Picardy Sheepdog",
+   "Picard",
+   "Berger De Picardie",
+   "",
+   "PICARDY-SHEEPDOG-176.html"
+  ],
+  "284": [
+   "Lapponian Herder",
+   "Finsk Hyrdehund (Lapsk Vallhund)",
+   "Lapinporokoira",
+   "",
+   "LAPPONIAN-HERDER-284.html"
+  ],
+  "223": [
+   "Dutch Shepherd Dog",
+   "Hollandsk Hyrdehund",
+   "Hollandse Herdershond",
+   "",
+   "DUTCH-SHEPHERD-DOG-223.html"
+  ],
+  "367": [
+   "Miniature American Shepherd",
+   "Miniature American Shepherd",
+   "Miniature American Shepherd",
+   "",
+   "MINIATURE-AMERICAN-SHEPHERD-367.html"
+  ],
+  "252": [
+   "Polish Tatra Shepherd",
+   "Polski Owczarek Podhalanski",
+   "Polski Owczarek Podhalanski",
+   "",
+   "POLISH-TATRA-SHEPHERD-252.html"
+  ],
+  "207": [
+   "Pekingese",
+   "Pekingeser",
+   "Pekingese",
+   "",
+   "PEKINGESE-207.html"
+  ],
+  "67": [
+   "Petit Basset Griffon Vendeen",
+   "Petit Basset Griffon Vendéen",
+   "Petit Basset Griffon Vendeen",
+   "",
+   "PETIT-BASSET-GRIFFON-VENDEEN-67.html"
+  ],
+  "200": [
+   "Italian Sighthound",
+   "Italiensk Mynde",
+   "Piccolo Levriero Italiano",
+   "",
+   "ITALIAN-SIGHTHOUND-200.html"
+  ],
+  "102": [
+   "Kleiner Münsterländer",
+   "Kleiner Münsterländer",
+   "Kleiner Münsterländer",
+   "",
+   "KLEINER-MUNSTERLANDER-102.html"
+  ],
+  "233": [
+   "Little Lion Dog",
+   "Löwchen",
+   "Petit Chien Lion",
+   "",
+   "LITTLE-LION-DOG-233.html"
+  ],
+  "352": [
+   "Russian Toy",
+   "Russisk Toy",
+   "Russkiy Toy",
+   "",
+   "RUSSIAN-TOY-352.html"
+  ],
+  "31": [
+   "Small Blue Gascony",
+   "Petit Bleu de Gascogne",
+   "Petit Bleu De Gascogne",
+   "",
+   "SMALL-BLUE-GASCONY-31.html"
+  ],
+  "90": [
+   "Burgos Pointing Dog",
+   "Perdiguero de Burgos",
+   "Perdiguero De Burgos",
+   "",
+   "BURGOS-POINTING-DOG-90.html"
+  ],
+  "104": [
+   "German Spaniel",
+   "Tysk Wachtelhund",
+   "Deutscher Wachtelhund",
+   "",
+   "GERMAN-SPANIEL-104.html"
+  ],
+  "224": [
+   "Drentsche Partridge Dog",
+   "Drentsche Patrijshond",
+   "Drentsche Patrijshond",
+   "",
+   "DRENTSCHE-PARTRIDGE-DOG-224.html"
+  ],
+  "222": [
+   "Stabijhoun",
+   "Stabyhoun",
+   "Stabijhoun",
+   "",
+   "STABIJHOUN-222.html"
+  ],
+  "187": [
+   "Portuguese Pointing Dog",
+   "Perdigueiro Portugues",
+   "Perdigueiro Português",
+   "",
+   "PORTUGUESE-POINTING-DOG-187.html"
+  ],
+  "336": [
+   "Spanish Water Dog",
+   "Spansk Vandhund",
+   "Perro De Agua Español",
+   "",
+   "SPANISH-WATER-DOG-336.html"
+  ],
+  "310": [
+   "Peruvian Hairless Dog",
+   "Peruviansk Hårløs",
+   "Perro Sin Pelo Del Perú",
+   "",
+   "PERUVIAN-HAIRLESS-DOG-310.html"
+  ],
+  "46": [
+   "Appenzell Cattle Dog",
+   "Appenzeller Sennenhund",
+   "Appenzeller Sennenhund",
+   "",
+   "APPENZELL-CATTLE-DOG-46.html"
+  ],
+  "47": [
+   "Entlebuch Cattle Dog",
+   "Entlebucher Sennenhund",
+   "Entlebucher Sennenhund",
+   "",
+   "ENTLEBUCH-CATTLE-DOG-47.html"
+  ],
+  "42": [
+   "Jämthund",
+   "Jämthund",
+   "Jämthund",
+   "",
+   "JAMTHUND-42.html"
+  ],
+  "312": [
+   "Nova Scotia Duck Tolling Retriever",
+   "Nova Scotia Duck Tolling Retriever",
+   "Nova Scotia Duck Tolling Retriever",
+   "",
+   "NOVA-SCOTIA-DUCK-TOLLING-RETRIEVER-312.html"
+  ],
+  "288": [
+   "Chinese Crested Dog",
+   "Chinese Crested",
+   "Chinese Crested Dog",
+   "",
+   "CHINESE-CRESTED-DOG-288.html"
+  ],
+  "146": [
+   "Rhodesian Ridgeback",
+   "Rhodesian Ridgeback",
+   "Rhodesian Ridgeback",
+   "",
+   "RHODESIAN-RIDGEBACK-146.html"
+  ],
+  "301": [
+   "American Water Spaniel",
+   "Amerikansk Vandspaniel",
+   "American Water Spaniel",
+   "",
+   "AMERICAN-WATER-SPANIEL-301.html"
+  ],
+  "298": [
+   "Romagna Water Dog",
+   "Lagotto Romagnolo",
+   "Lagotto Romagnolo",
+   "",
+   "ROMAGNA-WATER-DOG-298.html"
+  ],
+  "105": [
+   "French Water Dog",
+   "Barbet",
+   "Barbet",
+   "",
+   "FRENCH-WATER-DOG-105.html"
+  ],
+  "221": [
+   "Wetterhoun",
+   "Wetterhoun",
+   "Wetterhoun",
+   "",
+   "WETTERHOUN-221.html"
+  ],
+  "124": [
+   "Irish Water Spaniel",
+   "Irish Water Spaniel",
+   "Irish Water Spaniel",
+   "",
+   "IRISH-WATER-SPANIEL-124.html"
+  ],
+  "37": [
+   "Portuguese Water Dog",
+   "Cao de Agua Portugues",
+   "Cão De Água Português",
+   "",
+   "PORTUGUESE-WATER-DOG-37.html"
+  ],
+  "170": [
+   "Castro Laboreiro Dog",
+   "Cao de Castro Laboreiro",
+   "Cão De Castro Laboreiro",
+   "",
+   "CASTRO-LABOREIRO-DOG-170.html"
+  ],
+  "356": [
+   "Danish-Swedish Farmdog",
+   "Dansk/Svensk Gårdhund",
+   "Dansk-Svensk Gårdshund",
+   "",
+   "DANISH-SWEDISH-FARMDOG-356.html"
+  ],
+  "274": [
+   "Greenland Dog",
+   "Grønlandshund",
+   "Grønlandshund",
+   "",
+   "GREENLAND-DOG-274.html"
+  ],
+  "173": [
+   "Estrela Mountain Dog",
+   "Cao da Serra da Estrela",
+   "Cão Da Serra Da Estrela",
+   "",
+   "ESTRELA-MOUNTAIN-DOG-173.html"
+  ],
+  "137": [
+   "Pyrenean Mountain Dog",
+   "Pyrenéerhund",
+   "Chien De Montagne Des Pyrenees",
+   "",
+   "PYRENEAN-MOUNTAIN-DOG-137.html"
+  ],
+  "247": [
+   "Atlas Mountain Dog (Aidi",
+   "Aïdi",
+   "Aïdi (Chien De Montagne De L'Atlas)",
+   "",
+   "ATLAS-MOUNTAIN-DOG-AIDI-247.html"
+  ],
+  "232": [
+   "Deutsch Stichelhaar",
+   "Deutsch Stichelhaar",
+   "Deutsch Stichelhaar",
+   "",
+   "DEUTSCH-STICHELHAAR-232.html"
+  ],
+  "98": [
+   "German Wire- Haired Pointing Dog",
+   "Ruhåret Hønsehund",
+   "Deutsch Drahthaar",
+   "",
+   "GERMAN-WIRE-HAIRED-POINTING-DOG-98.html"
+  ],
+  "294": [
+   "Otterhound",
+   "Odderhund",
+   "Otterhound",
+   "",
+   "OTTERHOUND-294.html"
+  ],
+  "48": [
+   "Karelian Bear Dog",
+   "Karelsk Bjørnehund",
+   "Karjalankarhukoira",
+   "",
+   "KARELIAN-BEAR-DOG-48.html"
+  ],
+  "15": [
+   "Belgian Shepherd Dog",
+   "Belgisk Hyrdehund",
+   "Chien De Berger Belge",
+   "Malinois · Tervueren · Groenendael · Laekenois",
+   "BELGIAN-SHEPHERD-DOG-15.html"
+  ],
+  "194": [
+   "Bergamasco Shepherd Dog",
+   "Cane da Pastore Bergamasco",
+   "Cane Da Pastore Bergamasco",
+   "",
+   "BERGAMASCO-SHEPHERD-DOG-194.html"
+  ],
+  "87": [
+   "Catalan Sheepdog",
+   "Gos d'Atura Catala",
+   "Gos D'Atura Català",
+   "",
+   "CATALAN-SHEEPDOG-87.html"
+  ],
+  "201": [
+   "Abruzzes And Maremma Shepherd Dog",
+   "Maremma",
+   "Cane Da Pastore Abruzzese Maremmano",
+   "",
+   "ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html"
+  ],
+  "326": [
+   "South Russian Shepherd Dog",
+   "Sydrussisk Ovtcharka",
+   "Yuzhnorusskaya Ovcharka",
+   "",
+   "SOUTH-RUSSIAN-SHEPHERD-DOG-326.html"
+  ],
+  "289": [
+   "Icelandic Sheepdog",
+   "Islandsk Fårehund",
+   "Íslenskur Fjárhundur",
+   "",
+   "ICELANDIC-SHEEPDOG-289.html"
+  ],
+  "321": [
+   "Majorca Shepherd Dog",
+   "Ca de Bestiar",
+   "Ca De Bestiar",
+   "",
+   "MAJORCA-SHEPHERD-DOG-321.html"
+  ],
+  "251": [
+   "Polish Lowland Sheepdog",
+   "Polski Owczarek Nizinny",
+   "Polski Owczarek Nizinny",
+   "",
+   "POLISH-LOWLAND-SHEEPDOG-251.html"
+  ],
+  "93": [
+   "Portuguese Sheepdog",
+   "Cao da Serra de Aires",
+   "Cão Da Serra De Aires",
+   "",
+   "PORTUGUESE-SHEEPDOG-93.html"
+  ],
+  "357": [
+   "Romanian Bucovina Shepherd",
+   "Rumænsk Hyrdehund Bucovina",
+   "Ciobanesc Românesc De Bucovina",
+   "",
+   "ROMANIAN-BUCOVINA-SHEPHERD-357.html"
+  ],
+  "350": [
+   "Romanian Carpathian Shepherd Dog",
+   "Rumænsk Hyrdehund Carpatin",
+   "Ciobanesc Românesc Carpatin",
+   "",
+   "ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html"
+  ],
+  "41": [
+   "Yugoslavian Shepherd Dog - Sharplanina",
+   "Sarplanina",
+   "Jugoslovenski Ovcarski Pas-Sarplaninac",
+   "",
+   "YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html"
+  ],
+  "348": [
+   "Taiwan Dog",
+   "Taiwan Dog",
+   "Taiwan Dog",
+   "",
+   "TAIWAN-DOG-348.html"
+  ],
+  "248": [
+   "Pharaoh Hound",
+   "Pharaoh Hound",
+   "Pharaoh Hound",
+   "",
+   "PHARAOH-HOUND-248.html"
+  ],
+  "211": [
+   "Canadian Eskimo Dog",
+   "Canadian Eskimo Dog",
+   "Canadian Eskimo Dog",
+   "",
+   "CANADIAN-ESKIMO-DOG-211.html"
+  ],
+  "189": [
+   "Finnish Lapponian Dog",
+   "Finsk Lapphund",
+   "Suomenlapinkoira",
+   "",
+   "FINNISH-LAPPONIAN-DOG-189.html"
+  ],
+  "362": [
+   "Kintamani-Bali Dog",
+   "Anjing Kintamani-Bali",
+   "Anjing Kintamani-Bali",
+   "",
+   "KINTAMANI-BALI-DOG-362.html"
+  ],
+  "332": [
+   "Czechoslovakian Wolfdog",
+   "Ceskoslovenský Vlciak",
+   "Ceskoslovenský Vlciak",
+   "",
+   "CZECHOSLOVAKIAN-WOLFDOG-332.html"
+  ],
+  "311": [
+   "Saarloos Wolfhond",
+   "Saarlooswolfhound",
+   "Saarlooswolfhond",
+   "",
+   "SAARLOOS-WOLFHOND-311.html"
+  ],
+  "300": [
+   "Black And Tan Coonhound",
+   "Black and Tan Coonhound",
+   "Black And Tan Coonhound",
+   "",
+   "BLACK-AND-TAN-COONHOUND-300.html"
+  ],
+  "342": [
+   "Australian Shepherd",
+   "Australian Shepherd",
+   "Australian Shepherd",
+   "",
+   "AUSTRALIAN-SHEPHERD-342.html"
+  ],
+  "364": [
+   "Bohemian Shepherd Dog",
+   "Chodský Pes",
+   "Chodský Pes",
+   "",
+   "BOHEMIAN-SHEPHERD-DOG-364.html"
+  ],
+  "277": [
+   "Croatian Shepherd Dog",
+   "Kroatisk Hyrdehund",
+   "Hrvatski Ovcar",
+   "",
+   "CROATIAN-SHEPHERD-DOG-277.html"
+  ],
+  "373": [
+   "Romanian Raven Shepherd Dog",
+   "Ciobănesc Românesc Corb",
+   "Ciobănesc Românesc Corb",
+   "",
+   "ROMANIAN-RAVEN-SHEPHERD-DOG-373.html"
+  ],
+  "335": [
+   "Central Asia Shepherd Dog",
+   "Centralasiatisk Ovtcharka",
+   "Sredneasiatskaya Ovtcharka",
+   "",
+   "CENTRAL-ASIA-SHEPHERD-DOG-335.html"
+  ],
+  "141": [
+   "Long-Haired Pyrenean Sheepdog",
+   "Pyrenæisk Hyrdehund",
+   "Chien De Berger Des Pyrenees A Poil Long",
+   "",
+   "LONG-HAIRED-PYRENEAN-SHEEPDOG-141.html"
+  ],
+  "88": [
+   "Shetland Sheepdog",
+   "Shetland Sheepdog",
+   "Shetland Sheepdog",
+   "",
+   "SHETLAND-SHEEPDOG-88.html"
+  ],
+  "328": [
+   "Caucasian Shepherd Dog",
+   "Kaukasisk Ovtcharka",
+   "Kavkazskaïa Ovtcharka",
+   "",
+   "CAUCASIAN-SHEPHERD-DOG-328.html"
+  ],
+  "331": [
+   "Kangal Shepherd Dog",
+   "Kangal Çoban Köpegi",
+   "Kangal Çoban Köpegi",
+   "",
+   "KANGAL-SHEPHERD-DOG-331.html"
+  ],
+  "349": [
+   "Romanian Mioritic Shepherd Dog",
+   "Rumænsk Hyrdehund Mioritic",
+   "Ciobanesc Românesc Mioritic",
+   "",
+   "ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html"
+  ],
+  "308": [
+   "Dutch Smoushond",
+   "Hollandsk Smoushond",
+   "Hollandse Smoushond",
+   "",
+   "DUTCH-SMOUSHOND-308.html"
+  ],
+  "135": [
+   "Swedish Lapphund",
+   "Svensk Lapphund",
+   "Svensk Lapphund",
+   "",
+   "SWEDISH-LAPPHUND-135.html"
+  ],
+  "100": [
+   "Westphalian Dachsbracke",
+   "Westfälische Dachsbracke",
+   "Westfälische Dachsbracke",
+   "",
+   "WESTPHALIAN-DACHSBRACKE-100.html"
+  ],
+  "130": [
+   "Drever",
+   "Drever",
+   "Drever",
+   "",
+   "DREVER-130.html"
+  ],
+  "82": [
+   "Petit Brabançon",
+   "Petit Brabançon",
+   "Petit Brabançon",
+   "",
+   "PETIT-BRABANCON-82.html"
+  ],
+  "184": [
+   "German Pinscher",
+   "Tysk Pinscher",
+   "Deutscher Pinscher",
+   "",
+   "GERMAN-PINSCHER-184.html"
+  ],
+  "64": [
+   "Austrian Pinscher",
+   "Østrigsk Pinscher",
+   "Österreichischer Pinscher",
+   "",
+   "AUSTRIAN-PINSCHER-64.html"
+  ],
+  "185": [
+   "Miniature Pinscher",
+   "Dværgpinscher",
+   "Zwergpinscher",
+   "",
+   "MINIATURE-PINSCHER-185.html"
+  ],
+  "329": [
+   "Canarian Warren Hound",
+   "Podenco Canario",
+   "Podenco Canario",
+   "",
+   "CANARIAN-WARREN-HOUND-329.html"
+  ],
+  "89": [
+   "Ibizan Podenco",
+   "Podenco Ibicenco",
+   "Podenco Ibicenco",
+   "",
+   "IBIZAN-PODENCO-89.html"
+  ],
+  "94": [
+   "Portuguese Warren Hound-Portuguese Podengo",
+   "Podengo Portugues",
+   "Podengo Português",
+   "",
+   "PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html"
+  ],
+  "1": [
+   "English Pointer",
+   "Engelsk Pointer",
+   "English Pointer",
+   "",
+   "ENGLISH-POINTER-1.html"
+  ],
+  "30": [
+   "Porcelaine",
+   "Porcelaine",
+   "Porcelaine",
+   "",
+   "PORCELAINE-30.html"
+  ],
+  "346": [
+   "Presa Canario",
+   "Presa Canario",
+   "Presa Canario",
+   "",
+   "PRESA-CANARIO-346.html"
+  ],
+  "216": [
+   "Pudelpointer",
+   "Pudelpointer",
+   "Pudelpointer",
+   "",
+   "PUDELPOINTER-216.html"
+  ],
+  "253": [
+   "Pug",
+   "Mops",
+   "Pug",
+   "Carlino",
+   "PUG-253.html"
+  ],
+  "55": [
+   "Puli",
+   "Puli",
+   "Puli",
+   "",
+   "PULI-55.html"
+  ],
+  "56": [
+   "Pumi",
+   "Pumi",
+   "Pumi",
+   "",
+   "PUMI-56.html"
+  ],
+  "96": [
+   "Rafeiro Of Alentejo",
+   "Rafeiro do Alentejo",
+   "Rafeiro Do Alentejo",
+   "",
+   "RAFEIRO-OF-ALENTEJO-96.html"
+  ],
+  "275": [
+   "Brazilian Tracker",
+   "Rastreador Brasileiro",
+   "Rastreador Brasileiro",
+   "",
+   "BRAZILIAN-TRACKER-275.html"
+  ],
+  "213": [
+   "Hanoverian Scent Hound",
+   "Hannoveransk Schweisshund",
+   "Hannoverscher Schweisshund",
+   "",
+   "HANOVERIAN-SCENT-HOUND-213.html"
+  ],
+  "217": [
+   "Bavarian Mountain Scent Hound",
+   "Bayersk Bjergschweisshund",
+   "Bayerischer Gebirgsschweisshund",
+   "",
+   "BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html"
+  ],
+  "371": [
+   "Andalusian Terrier, Sherry Terrier",
+   "Ratonero Bodeguero Andaluz",
+   "Ratonero Bodeguero Andaluz",
+   "",
+   "ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html"
+  ],
+  "363": [
+   "Prague Ratter",
+   "Pražský Krysarík",
+   "Prazsky Krysarik",
+   "",
+   "PRAGUE-RATTER-363.html"
+  ],
+  "370": [
+   "Valencian Terrier",
+   "Valencian Terrier",
+   "Gos Rater Valencià",
+   "",
+   "VALENCIAN-TERRIER-370.html"
+  ],
+  "147": [
+   "Rottweiler",
+   "Rottweiler",
+   "Rottweiler",
+   "",
+   "ROTTWEILER-147.html"
+  ],
+  "204": [
+   "Spanish Hound",
+   "Sabueso Espanol",
+   "Sabueso Español",
+   "",
+   "SPANISH-HOUND-204.html"
+  ],
+  "376": [
+   "Colombian Fino Hound",
+   "Sabueso Fino Colombiano",
+   "Sabueso Fino Colombiano",
+   "",
+   "COLOMBIAN-FINO-HOUND-376.html"
+  ],
+  "299": [
+   "German Hound",
+   "Deutsche Bracke",
+   "Deutsche Bracke",
+   "",
+   "GERMAN-HOUND-299.html"
+  ],
+  "325": [
+   "Medium-Sized Anglo-French Hound",
+   "Anglo-Français de Petite Venerie",
+   "Anglo-Français De Petite Venerie",
+   "",
+   "MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html"
+  ],
+  "28": [
+   "Artois Hound",
+   "Chien d'Artois",
+   "Chien D'Artois",
+   "",
+   "ARTOIS-HOUND-28.html"
+  ],
+  "63": [
+   "Austrian Black And Tan Hound",
+   "Brandlbracke",
+   "Brandlbracke - (Vieräugl)",
+   "",
+   "AUSTRIAN-BLACK-AND-TAN-HOUND-63.html"
+  ],
+  "155": [
+   "Bosnian Broken-Haired Hound - Called Barak",
+   "Bosnisk Støver",
+   "Bosanski Ostrodlaki Gonic-Barak",
+   "",
+   "BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html"
+  ],
+  "366": [
+   "Estonian Hound",
+   "Estisk Støver",
+   "Eesti Hagijas",
+   "",
+   "ESTONIAN-HOUND-366.html"
+  ],
+  "266": [
+   "Hygen Hound",
+   "Hygenhund",
+   "Hygenhund",
+   "",
+   "HYGEN-HOUND-266.html"
+  ],
+  "151": [
+   "Istrian Short-Haired Hound",
+   "Istrisk Støver",
+   "Istarski Kratkodlaki Gonic",
+   "",
+   "ISTRIAN-SHORT-HAIRED-HOUND-151.html"
+  ],
+  "152": [
+   "Istrian Wire-Haired Hound",
+   "Istrisk Støver",
+   "Istarski Ostrodlaki Gonic",
+   "",
+   "ISTRIAN-WIRE-HAIRED-HOUND-152.html"
+  ],
+  "375": [
+   "Appennine Hound - Italian Hare-Hunting Dog",
+   "Segugio dell’Appennino",
+   "Segugio Dell'Appennino",
+   "",
+   "APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html"
+  ],
+  "279": [
+   "Montenegrin Mountain Hound",
+   "Montenegrinsk Bjergstøver",
+   "Crnogorski Planinski Gonic",
+   "",
+   "MONTENEGRIN-MOUNTAIN-HOUND-279.html"
+  ],
+  "129": [
+   "Smålandsstövare",
+   "Smålandsstøver",
+   "Smålandsstövare",
+   "",
+   "SMALANDSSTOVARE-129.html"
+  ],
+  "20": [
+   "Ariegeois",
+   "Ariegeois",
+   "Ariegeois",
+   "",
+   "ARIEGEOIS-20.html"
+  ],
+  "377": [
+   "Tatra Hound",
+   "Tatranský Durič",
+   "Tatranský Durič",
+   "",
+   "TATRA-HOUND-377.html"
+  ],
+  "68": [
+   "Tyrolean Hound",
+   "Tiroler Bracke",
+   "Tiroler Bracke",
+   "",
+   "TYROLEAN-HOUND-68.html"
+  ],
+  "154": [
+   "Posavatz Hound",
+   "Posavski Støver",
+   "Posavski Gonic",
+   "",
+   "POSAVATZ-HOUND-154.html"
+  ],
+  "244": [
+   "Slovakian Hound",
+   "Slovakisk Støver",
+   "Slovenský Kopov",
+   "",
+   "SLOVAKIAN-HOUND-244.html"
+  ],
+  "62": [
+   "Coarse-Haired Styrian Hound",
+   "Steirische Rauhhaarbracke",
+   "Steirische Rauhhaarbracke",
+   "",
+   "COARSE-HAIRED-STYRIAN-HOUND-62.html"
+  ],
+  "51": [
+   "Finnish Hound",
+   "Finsk Støver",
+   "Suomenajokoira",
+   "",
+   "FINNISH-HOUND-51.html"
+  ],
+  "316": [
+   "French White And Orange Hound",
+   "Français Blanc et Orange",
+   "Français Blanc Et Orange",
+   "",
+   "FRENCH-WHITE-AND-ORANGE-HOUND-316.html"
+  ],
+  "220": [
+   "French White & Black Hound",
+   "Français Blanc et Noir",
+   "Français Blanc Et Noir",
+   "",
+   "FRENCH-WHITE-BLACK-HOUND-220.html"
+  ],
+  "219": [
+   "French Tricolour Hound",
+   "Français Tricolore",
+   "Français Tricolore",
+   "",
+   "FRENCH-TRICOLOUR-HOUND-219.html"
+  ],
+  "267": [
+   "Halden Hound",
+   "Haldenstøver",
+   "Haldenstøver",
+   "",
+   "HALDEN-HOUND-267.html"
+  ],
+  "132": [
+   "Hamiltonstövare",
+   "Hamiltonstøver",
+   "Hamiltonstövare",
+   "",
+   "HAMILTONSTOVARE-132.html"
+  ],
+  "214": [
+   "Hellenic Hound",
+   "Græsk Støver",
+   "Hellinikos Ichnilatis",
+   "",
+   "HELLENIC-HOUND-214.html"
+  ],
+  "241": [
+   "Hungarian Hound - Transylvanian Scent Hound",
+   "Transylvansk Støver",
+   "Erdélyi Kopó",
+   "",
+   "HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html"
+  ],
+  "198": [
+   "Italian Rough-Haired Segugio",
+   "Segugio",
+   "Segugio Italiano A Pelo Forte",
+   "",
+   "ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html"
+  ],
+  "337": [
+   "Italian Short-Haired Segugio",
+   "Segugio",
+   "Segugio Italiano A Pelo Raso",
+   "",
+   "ITALIAN-SHORT-HAIRED-SEGUGIO-337.html"
+  ],
+  "203": [
+   "Norwegian Hound",
+   "Dunker Støver",
+   "Dunker",
+   "",
+   "NORWEGIAN-HOUND-203.html"
+  ],
+  "24": [
+   "Poitevin",
+   "Poitevin",
+   "Poitevin",
+   "",
+   "POITEVIN-24.html"
+  ],
+  "52": [
+   "Polish Hound",
+   "Ogar Polski",
+   "Ogar Polski",
+   "",
+   "POLISH-HOUND-52.html"
+  ],
+  "131": [
+   "Schillerstövare",
+   "Schiller Støver",
+   "Schillerstövare",
+   "",
+   "SCHILLERSTOVARE-131.html"
+  ],
+  "150": [
+   "Serbian Hound",
+   "Serbisk Støver",
+   "Srpski Gonic",
+   "",
+   "SERBIAN-HOUND-150.html"
+  ],
+  "59": [
+   "Swiss Hound",
+   "Schweizisk Støver",
+   "Schweizer Laufhund - Chien Courant Suisse",
+   "",
+   "SWISS-HOUND-59.html"
+  ],
+  "60": [
+   "Small Swiss Hound",
+   "Lille Schweizer Støver",
+   "Schweizer Niederlaufhund",
+   "",
+   "SMALL-SWISS-HOUND-60.html"
+  ],
+  "229": [
+   "Serbian Tricolour Hound",
+   "Serbisk Støver",
+   "Srpski Trobojni Gonic",
+   "",
+   "SERBIAN-TRICOLOUR-HOUND-229.html"
+  ],
+  "269": [
+   "Saluki",
+   "Saluki",
+   "Saluki",
+   "",
+   "SALUKI-269.html"
+  ],
+  "212": [
+   "Samoyed",
+   "Samojedhund",
+   "Samoiedskaïa Sabaka",
+   "",
+   "SAMOYED-212.html"
+  ],
+  "61": [
+   "St. Bernard",
+   "Sankt Bernhardshund",
+   "St.Bernhardshund - Bernhardiner",
+   "",
+   "ST-BERNARD-61.html"
+  ],
+  "313": [
+   "Dutch Schapendoes",
+   "Schapendoes",
+   "Nederlandse Schapendoes",
+   "",
+   "DUTCH-SCHAPENDOES-313.html"
+  ],
+  "83": [
+   "Schipperke",
+   "Schipperke",
+   "Schipperke",
+   "",
+   "SCHIPPERKE-83.html"
+  ],
+  "182": [
+   "Schnauzer",
+   "Schnauzer",
+   "Schnauzer",
+   "",
+   "SCHNAUZER-182.html"
+  ],
+  "181": [
+   "Giant Schnauzer",
+   "Riesenschnauzer",
+   "Riesenschnauzer",
+   "",
+   "GIANT-SCHNAUZER-181.html"
+  ],
+  "183": [
+   "Miniature Schnauzer",
+   "Dværgschnauzer",
+   "Zwergschnauzer",
+   "",
+   "MINIATURE-SCHNAUZER-183.html"
+  ],
+  "73": [
+   "Scottish Terrier",
+   "Skotsk Terrier",
+   "Scottish Terrier",
+   "",
+   "SCOTTISH-TERRIER-73.html"
+  ],
+  "74": [
+   "Sealyham Terrier",
+   "Sealyham Terrier",
+   "Sealyham Terrier",
+   "",
+   "SEALYHAM-TERRIER-74.html"
+  ],
+  "361": [
+   "Segugio Maremmano",
+   "Segugio Maremmano",
+   "Segugio Maremmano",
+   "",
+   "SEGUGIO-MAREMMANO-361.html"
+  ],
+  "2": [
+   "English Setter",
+   "Engelsk Setter",
+   "English Setter",
+   "",
+   "ENGLISH-SETTER-2.html"
+  ],
+  "120": [
+   "Irish Red Setter",
+   "Irsk Setter",
+   "Irish Red Setter",
+   "",
+   "IRISH-RED-SETTER-120.html"
+  ],
+  "330": [
+   "Irish Red And White Setter",
+   "Irsk Rød/Hvid Setter",
+   "Irish Red And White Setter",
+   "",
+   "IRISH-RED-AND-WHITE-SETTER-330.html"
+  ],
+  "309": [
+   "Shar Pei",
+   "Shar Pei",
+   "Shar Pei",
+   "",
+   "SHAR-PEI-309.html"
+  ],
+  "257": [
+   "Shiba",
+   "Shiba",
+   "Shiba",
+   "Shiba Inu",
+   "SHIBA-257.html"
+  ],
+  "208": [
+   "Shih Tzu",
+   "Shih Tzu",
+   "Shih Tzu",
+   "",
+   "SHIH-TZU-208.html"
+  ],
+  "319": [
+   "Shikoku",
+   "Shikoku",
+   "Shikoku",
+   "",
+   "SHIKOKU-319.html"
+  ],
+  "75": [
+   "Skye Terrier",
+   "Skye Terrier",
+   "Skye Terrier",
+   "",
+   "SKYE-TERRIER-75.html"
+  ],
+  "188": [
+   "Sloughi",
+   "Sloughi",
+   "Sloughi",
+   "",
+   "SLOUGHI-188.html"
+  ],
+  "40": [
+   "Irish Soft Coated Wheaten Terrier",
+   "Irish Softcoated Wheaten Terrier",
+   "Irish Soft Coated Wheaten Terrier",
+   "",
+   "IRISH-SOFT-COATED-WHEATEN-TERRIER-40.html"
+  ],
+  "106": [
+   "Blue Picardy Spaniel",
+   "Epagneul Bleu de Picardie",
+   "Epagneul Bleu De Picardie",
+   "",
+   "BLUE-PICARDY-SPANIEL-106.html"
+  ],
+  "95": [
+   "Brittany Spaniel",
+   "Breton",
+   "Epagneul Breton",
+   "",
+   "BRITTANY-SPANIEL-95.html"
+  ],
+  "77": [
+   "Continental Toy Spaniel",
+   "Kontinental Dværgspaniel",
+   "Epagneul Nain Continental",
+   "Papillon · Phalène",
+   "CONTINENTAL-TOY-SPANIEL-77.html"
+  ],
+  "114": [
+   "Pont-Audemer Spaniel",
+   "Epagneul de Pont-Audemer",
+   "Epagneul De Pont-Audemer",
+   "",
+   "PONT-AUDEMER-SPANIEL-114.html"
+  ],
+  "175": [
+   "French Spaniel",
+   "Epagneul Français",
+   "Epagneul Français",
+   "",
+   "FRENCH-SPANIEL-175.html"
+  ],
+  "206": [
+   "Japanese Chin",
+   "Japanese Chin",
+   "Chin",
+   "",
+   "JAPANESE-CHIN-206.html"
+  ],
+  "108": [
+   "Picardy Spaniel",
+   "Epagneul Picard",
+   "Epagneul Picard",
+   "",
+   "PICARDY-SPANIEL-108.html"
+  ],
+  "231": [
+   "Tibetan Spaniel",
+   "Tibetansk Spaniel",
+   "Tibetan Spaniel",
+   "",
+   "TIBETAN-SPANIEL-231.html"
+  ],
+  "97": [
+   "German Spitz",
+   "Tysk Spids",
+   "Deutscher Spitz",
+   "Pomeranian · Keeshond · Kleinspitz · Mittelspitz · Grossspitz",
+   "GERMAN-SPITZ-97.html"
+  ],
+  "14": [
+   "Swedish Vallhund",
+   "Västgötaspids",
+   "Västgötaspets",
+   "",
+   "SWEDISH-VALLHUND-14.html"
+  ],
+  "276": [
+   "Norrbottenspitz",
+   "Norrbottenspids",
+   "Norrbottenspets",
+   "",
+   "NORRBOTTENSPITZ-276.html"
+  ],
+  "49": [
+   "Finnish Spitz",
+   "Finsk Spids",
+   "Suomenpystykorva",
+   "",
+   "FINNISH-SPITZ-49.html"
+  ],
+  "262": [
+   "Japanese Spitz",
+   "Japansk Spids",
+   "Nihon Supittsu",
+   "",
+   "JAPANESE-SPITZ-262.html"
+  ],
+  "126": [
+   "Welsh Springer Spaniel",
+   "Welsh Springer Spaniel",
+   "Welsh Springer Spaniel",
+   "",
+   "WELSH-SPRINGER-SPANIEL-126.html"
+  ],
+  "125": [
+   "English Springer Spaniel",
+   "Engelsk Springer Spaniel",
+   "English Springer Spaniel",
+   "",
+   "ENGLISH-SPRINGER-SPANIEL-125.html"
+  ],
+  "76": [
+   "Staffordshire Bull Terrier",
+   "Staffordshire Bull Terrier",
+   "Staffordshire Bull Terrier",
+   "",
+   "STAFFORDSHIRE-BULL-TERRIER-76.html"
+  ],
+  "127": [
+   "Sussex Spaniel",
+   "Sussex Spaniel",
+   "Sussex Spaniel",
+   "",
+   "SUSSEX-SPANIEL-127.html"
+  ],
+  "142": [
+   "Slovakian Chuvach",
+   "Slovensky Cuvac",
+   "Slovenský Cuvac",
+   "",
+   "SLOVAKIAN-CHUVACH-142.html"
+  ],
+  "148": [
+   "Dachshund",
+   "Gravhund",
+   "Dachshund",
+   "Teckel",
+   "DACHSHUND-148.html"
+  ],
+  "50": [
+   "Newfoundland",
+   "Newfoundland",
+   "Newfoundland",
+   "",
+   "NEWFOUNDLAND-50.html"
+  ],
+  "341": [
+   "Brazilian Terrier",
+   "Terrier Brasileiro",
+   "Terrier Brasileiro",
+   "",
+   "BRAZILIAN-TERRIER-341.html"
+  ],
+  "103": [
+   "German Hunting Terrier",
+   "Tysk Jagtterrier",
+   "Deutscher Jagdterrier",
+   "",
+   "GERMAN-HUNTING-TERRIER-103.html"
+  ],
+  "246": [
+   "Czech Terrier",
+   "Cesky Terrier",
+   "Ceský Terier",
+   "",
+   "CZECH-TERRIER-246.html"
+  ],
+  "13": [
+   "English Toy Terrier (Black &Tan",
+   "Engelsk Toy Terrier",
+   "English Toy Terrier",
+   "",
+   "ENGLISH-TOY-TERRIER-BLACK-TAN-13.html"
+  ],
+  "302": [
+   "Irish Glen Of Imaal Terrier",
+   "Irish Glen of Imaal Terrier",
+   "Irish Glen Of Imaal Terrier",
+   "",
+   "IRISH-GLEN-OF-IMAAL-TERRIER-302.html"
+  ],
+  "139": [
+   "Irish Terrier",
+   "Irsk Terrier",
+   "Irish Terrier",
+   "",
+   "IRISH-TERRIER-139.html"
+  ],
+  "345": [
+   "Jack Russell Terrier",
+   "Jack Russell Terrier",
+   "Jack Russell Terrier",
+   "",
+   "JACK-RUSSELL-TERRIER-345.html"
+  ],
+  "259": [
+   "Japanese Terrier",
+   "Japansk Terrier",
+   "Nihon Teria",
+   "",
+   "JAPANESE-TERRIER-259.html"
+  ],
+  "327": [
+   "Russian Black Terrier",
+   "Sort Russisk Terrier",
+   "Russkiy Tchiorny Terrier",
+   "",
+   "RUSSIAN-BLACK-TERRIER-327.html"
+  ],
+  "236": [
+   "Australian Silky Terrier",
+   "Australian Silky Terrier",
+   "Australian Silky Terrier",
+   "",
+   "AUSTRALIAN-SILKY-TERRIER-236.html"
+  ],
+  "209": [
+   "Tibetan Terrier",
+   "Tibetansk Terrier",
+   "Tibetan Terrier",
+   "",
+   "TIBETAN-TERRIER-209.html"
+  ],
+  "358": [
+   "Thai Bangkaew Dog",
+   "Thai Bangkaew Dog",
+   "Thai Bangkaew Dog",
+   "",
+   "THAI-BANGKAEW-DOG-358.html"
+  ],
+  "338": [
+   "Thai Ridgeback Dog",
+   "Thai Ridgeback Dog",
+   "Thai Ridgeback Dog",
+   "",
+   "THAI-RIDGEBACK-DOG-338.html"
+  ],
+  "260": [
+   "Tosa",
+   "Tosa",
+   "Tosa",
+   "",
+   "TOSA-260.html"
+  ],
+  "195": [
+   "Italian Volpino",
+   "Volpino Italiano",
+   "Volpino Italiano",
+   "",
+   "ITALIAN-VOLPINO-195.html"
+  ],
+  "99": [
+   "Weimaraner",
+   "Weimaraner",
+   "Weimaraner",
+   "",
+   "WEIMARANER-99.html"
+  ],
+  "38": [
+   "Welsh Corgi (Cardigan)",
+   "Welsh Corgi Cardigan",
+   "Welsh Corgi (Cardigan)",
+   "",
+   "WELSH-CORGI-CARDIGAN-38.html"
+  ],
+  "39": [
+   "Welsh Corgi (Pembroke)",
+   "Welsh Corgi Pembroke",
+   "Welsh Corgi (Pembroke)",
+   "",
+   "WELSH-CORGI-PEMBROKE-39.html"
+  ],
+  "78": [
+   "Welsh Terrier",
+   "Welsh Terrier",
+   "Welsh Terrier",
+   "",
+   "WELSH-TERRIER-78.html"
+  ],
+  "85": [
+   "West Highland White Terrier",
+   "West Highland White Terrier",
+   "West Highland White Terrier",
+   "",
+   "WEST-HIGHLAND-WHITE-TERRIER-85.html"
+  ],
+  "162": [
+   "Whippet",
+   "Whippet",
+   "Whippet",
+   "",
+   "WHIPPET-162.html"
+  ],
+  "234": [
+   "Xoloitzcuintle",
+   "Xoloitzcuintle",
+   "Xoloitzcuintle",
+   "",
+   "XOLOITZCUINTLE-234.html"
+  ],
+  "86": [
+   "Yorkshire Terrier",
+   "Yorkshire Terrier",
+   "Yorkshire Terrier",
+   "Yorkie",
+   "YORKSHIRE-TERRIER-86.html"
+  ]
+ }
+}

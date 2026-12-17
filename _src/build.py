@@ -2,6 +2,7 @@
 import json,re,math,os,unicodedata
 from pathlib import Path
 from html import escape,unescape
+from bibliografia import bibliography, citations as sources
 from recursos import TEMAS,GRUPOS,NOTAS,FUENTES,DUDAS,DATOS
 os.chdir(Path(__file__).resolve().parent.parent)
 def read(path):return Path(path).read_text(encoding="utf-8")
@@ -20,10 +21,6 @@ def button(slug,title,ico,style=''):
     return f'<a class="btn {style}" href="{href(slug)}">{icon(ico)} {title}</a>'
 def heading(name,action=''):
     return f'<div class="section-title"><h2>{name}</h2>{action}</div>'
-def sources(keys):
-    def item(name,url):
-        return f'<a href="{url}" rel="noopener">{name} {icon("external-link")}</a>' if url else name
-    return '<ul class="sources">'+''.join('<li>'+item(*FUENTES[k])+'</li>' for k in keys)+'</ul>'
 def body_for(slug,lines):
     if not lines:
         return read('_src/textos/'+slug+'.html')
@@ -64,30 +61,33 @@ def navbar(page):
 <header class="site"><div class="wrap bar">{brand}
 <nav id="nav" aria-label="Principal">
 {tab('index','Inicio')}<div class="drop"><button id="topics-toggle" aria-expanded="false" aria-controls="topics-menu" class="{'active' if current=='guia' else ''}">Guía canina {icon('chevron-down')}</button>
-<div id="topics-menu" hidden><div>{submenu}</div>{link('guia','Ver toda la guía')}</div></div>
+<div id="topics-menu" hidden><div>{submenu}</div>{link('guia','Ver toda la guía')}{link('fuentes','Bibliografía')}</div></div>
 {tab('razas','Razas')}{tab('curiosidades','Curiosidades')}{tab('blog','Blog')}{tab('sobre-mi','Sobre mí')}
 <a class="small-only" href="guardados.html">Mis lecturas</a><a class="small-only" href="apoyame.html">Apoya el proyecto</a>
-</nav><div class="actions"><button aria-label="Buscar en la web" class="round" id="search-open">{icon('search')}</button>
+</nav><div class="actions"><details class="language"><summary aria-label="ES · Cambiar idioma">ES {icon('chevron-down')}</summary><div>
+<a lang="es" hreflang="es" href="{href(page)}">Español</a><a lang="en" hreflang="en" href="en/{href(page)}">English</a><a lang="da" hreflang="da" href="da/{href(page)}">Dansk</a>
+</div></details><button aria-label="Buscar en la web" class="round" id="search-open">{icon('search')}</button>
 {button('apoyame','Apoyar','heart','small')}
 <button id="mobile" class="round small-only" aria-controls="nav" aria-expanded="false" aria-label="Menú de navegación">{icon('menu')}</button></div>
 </div></header>"""
 footer=f"""<footer class="end"><div class="wrap"><div class="foot-grid">
-<div>{brand}<p>Educación canina en español, abierta a todas las familias.</p></div>
+<div>{brand}<p>Educación canina para todas las familias.</p></div>
 <div><strong>Aprender</strong><a href="guia.html">Guía canina</a><a href="razas.html">Directorio de razas</a><a href="test.html">Test canino</a><a href="guardados.html">Mis lecturas</a></div>
 <div><strong>Consultar</strong><a href="dudas.html">Preguntas frecuentes</a><a href="glosario.html">Glosario</a><a href="prevencion.html">Salud y urgencias</a><a href="servicios.html">Ayuda profesional</a></div>
-<div><strong>El proyecto</strong><a href="sobre-mi.html">Sobre mí</a><a href="blog.html">Blog científico</a><a href="fuentes.html">Bibliografía y créditos</a><a href="apoyame.html">Apoyar</a></div>
+<div><strong>El proyecto</strong><a href="sobre-mi.html">Sobre mí</a><a href="blog.html">Blog científico</a><a href="fuentes.html">Bibliografía</a><a href="apoyame.html">Apoyar</a></div>
 </div><div class="legal"><span>© Allku Yachana</span><span>Información educativa. Ante dudas de salud, consulta con tu veterinario.</span></div></div></footer>
 <dialog id="search" aria-label="Buscar en Allku Yachana"><div class="searchline">{icon('search')}<input type="search" id="query" placeholder="Buscar guías, razas, preguntas…" aria-label="Término de búsqueda" autofocus><button class="round" aria-label="Cerrar buscador" id="close">{icon('x')}</button></div><div class="results" id="results"></div></dialog>"""
 def page(slug,title,desc,body,img='amigo',scripts=''):
     PAGES.append(slug)
+    alternate=''.join(f'<link rel="alternate" hreflang="{lang}" href="{URL}{folder}{href(slug) if slug!="index" else ""}">' for lang,folder in [('es',''),('en','en/'),('da','da/'),('x-default','')])
     save(href(slug),f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · {PROJECT}</title><meta name="description" content="{escape(desc)}">
-<link rel="canonical" href="{URL+href(slug) if slug!='index' else URL}">
+{alternate}<link rel="canonical" href="{URL+href(slug) if slug!='index' else URL}">
 <link rel="icon" href="assets/allku.svg"><link rel="preload" href="assets/dm.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="{escape(title)} · {PROJECT}"><meta property="og:description" content="{escape(desc)}"><meta property="og:image" content="{URL}images/{img}.webp">
 <link rel="stylesheet" href="assets/style.css">
-<script defer src="assets/indice.js"></script>{scripts}<script defer src="assets/site.js"></script></head>
+<script defer src="assets/ui.js"></script><script defer src="assets/indice.js"></script>{scripts}<script defer src="assets/site.js"></script></head>
 <body data-page="{slug}">{navbar(slug)}<main id="contenido-principal">{body}</main>
 {footer}</body></html>""")
 def card(slug):
@@ -141,8 +141,8 @@ def article(slug,a):
     page(slug,title,desc,f"""<div class="intro reading"><div class="wrap"><div><a class="link" href="{back}">{icon('arrow-left')} {TEMAS[topic][0]}</a>
 <h1>{title}</h1><p>{desc}</p><div class="tools"><span>{icon('clock-3')}{a['minutes']} min de lectura</span><button id="save">{icon('bookmark')}Guardar</button>
 <button id="print">{icon('printer')}Imprimir</button></div></div>{photo(img,'','eager')}</div></div>
-<div class="wrap read"><aside><strong>En esta lectura</strong>{''.join(toc)}<a href="#bibliografia">Fuentes y lecturas</a><a href="guardados.html">{icon('bookmark')}Mis lecturas</a></aside>
-<article class="prose">{body}<section id="bibliografia"><h2>Fuentes y lecturas</h2>{sources(a['refs'])}</section>
+<div class="wrap read"><aside><strong>En esta lectura</strong>{''.join(toc)}<a href="#bibliografia">Bibliografía</a><a href="guardados.html">{icon('bookmark')}Mis lecturas</a></aside>
+<article class="prose">{body}<section id="bibliografia"><h2>Bibliografía</h2>{sources(a['refs'])}{link('fuentes','Ver bibliografía completa')}</section>
 <div class="note">Esta guía es educativa. Si hay dolor, cambios repentinos de conducta o riesgo de mordida, consulta con tu veterinario. <a href="servicios.html">Cómo buscar ayuda.</a></div>
 </article></div><section class="wrap block">{heading('Para seguir aprendiendo',link('guia','Toda la guía'))}{cards(related[:3])}</section>""",img)
 for slug,a in book.items():article(slug,a)
@@ -184,7 +184,7 @@ def directory():
 <div class="shortcuts">{link('tipos','Los diez grupos y los mestizos')}{link('genetica','¿La raza predice el carácter?')}</div>
 <div class="filter"><input type="search" id="filter" aria-label="Buscar raza" placeholder="Buscar por raza, país o variedad…"><select aria-label="Grupo de razas" id="group">{options}</select></div>
 <div role="status" id="status"></div><button hidden class="link reset">Quitar filtros</button>
-<div class="breed-list">{''.join(items)}</div><p class="fine">Consulta también la <a href="https://www.rvc.ac.uk/Media/Default/small-animal/documents/qmha-info-sheet-brachy-dogs.pdf">guía del Royal Veterinary College sobre perros braquicéfalos (PDF)</a>. Clasificación según la <a href="https://www.fci.be/es/nomenclature/">nomenclatura de la FCI</a>. Las notas prácticas de las razas destacadas son orientativas. Cada perro tiene sus propias preferencias.</p></section>""",'razas')
+<div class="breed-list">{''.join(items)}</div><p class="fine">Consulta también la <a href="https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/brachycephalic-obstructive-airway-syndrome-boas">guía de la Universidad de Cornell sobre problemas respiratorios en perros braquicéfalos</a>. Clasificación según la <a href="https://www.fci.be/es/nomenclature/">nomenclatura de la FCI</a>. Las notas prácticas de las razas destacadas son orientativas. Cada perro tiene sus propias preferencias.</p></section>""",'razas')
 directory()
 def simple(slug,title,label,desc,content,img=''):
     page(slug,title,desc,intro(label,title,desc,img)+f'<article class="wrap solo prose">{content}</article>',img or 'amigo')
@@ -203,8 +203,8 @@ simple('servicios','Cómo elegir ayuda profesional','Servicios caninos','Qué pr
 <h2>Paseos educativos</h2><p>Comprueba el equipo, el número de perros por persona, los criterios de compatibilidad y las medidas ante un escape. Pide una primera salida conjunta para observar cómo gestiona cruces y pausas.</p>
 <h2>Guardería de día</h2><p>Visita las instalaciones. Comprueba que existen descansos reales, espacios para separarse, supervisión y un protocolo veterinario. Si la convivencia en grupo le resulta abrumadora, considera cuidados individuales.</p>
 <p><a href="https://avsab.org/resources/position-statements/">Recomendaciones de la AVSAB sobre métodos de educación</a></p>""",'familia')
-simple('fuentes','Fuentes y créditos','Documentación','Bibliografía de consulta y criterios de la guía.',f"""<h2>Cómo se preparan las lecturas</h2><p>La guía reúne explicaciones propias, contenidos revisados del proyecto y ejercicios educativos. Las referencias de cada página permiten ampliar la lectura. Los resultados de estudios concretos se describen con su contexto. Las decisiones clínicas corresponden al equipo veterinario de cada animal.</p>
-<h2>Manuales de referencia</h2>{sources(k for k,v in FUENTES.items() if not v[1])}<h2>Estudios y recursos públicos</h2>{sources(k for k,v in FUENTES.items() if v[1])}
+simple('fuentes','Bibliografía y créditos','Documentación','Bibliografía de consulta y criterios de la guía.',f"""<h2>Cómo se preparan las lecturas</h2><p>La guía reúne explicaciones propias, contenidos revisados del proyecto y ejercicios educativos. Las referencias de cada página permiten ampliar la lectura. Los resultados de estudios concretos se describen con su contexto. Las decisiones clínicas corresponden al equipo veterinario de cada animal.</p>
+{bibliography()}
 <h2>Recursos visuales</h2><p>Imagen de Jenner y Punku del archivo del proyecto. Ilustraciones fotográficas creadas con IA para esta web. Son imágenes de acompañamiento, sin valor diagnóstico. Iconos de <a href="assets/Lucide-LICENSE.txt">Lucide</a> y tipografía <a href="assets/DM-Sans-LICENSE.txt">DM Sans</a>.</p>
 <h2>Preferencias locales</h2><p>Las lecturas guardadas, la ronda en curso y la última puntuación del test se almacenan en este navegador. Puedes retirarlas desde cada lectura y desde el test, o borrar los datos del sitio. El buscador funciona en tu dispositivo.</p>""")
 glossary=[
@@ -237,7 +237,7 @@ for i,(q,ans) in enumerate(glossary):index.append([q,'glosario.html#g'+str(i),'G
 for s,n in [('guardados','Mis lecturas guardadas'),('guia','Guía canina'),('test','Test canino'),('razas','Directorio de razas'),('servicios','Servicios y ayuda profesional'),('apoyame','Apoyar el proyecto'),('fuentes','Bibliografía y fuentes'),('sobre-mi','Sobre mí'),('dudas','Preguntas frecuentes'),('curiosidades','Curiosidades'),('blog','Blog científico'),('glosario','Glosario')]:
     index.append([n,href(s),'Página',''])
 save('assets/indice.js','const indice = '+json.dumps(index,ensure_ascii=False,indent=None)+';')
-save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+URL+(href(s) if s!='index' else '')+'</loc></url>\n' for s in PAGES if s!='guardados')+'</urlset>')
+save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+URL+folder+(href(s) if s!='index' else '')+'</loc></url>\n' for folder in ("","en/","da/") for s in PAGES if s!='guardados')+'</urlset>')
 print(len(PAGES),'páginas,',len(book),'lecturas,',len(index),'entradas')
 
 # La primera opción es la clave. El navegador baraja cada ronda y sus opciones.
@@ -249,3 +249,6 @@ levels.append([[f'¿En qué grupo de la FCI se clasifica la raza {name}?',GRUPOS
 assert all(len(q)==len(set(q))==5 for level in levels for q in level)
 save('quiz-questions.js','const preguntas = '+json.dumps(levels,ensure_ascii=False)+';')
 print([len(level) for level in levels])
+
+from idiomas import translate_site
+translate_site(PAGES, index, breeds, levels, selected, URL)

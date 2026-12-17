@@ -2,8 +2,8 @@
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => [...root.querySelectorAll(selector)];
 const page = document.body.dataset.page;
-const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g,' ').trim();
-const tokens = term => normalize(term).split(' ').filter(x=>x && !['que','los','las','del','por','como','mi','un','una','el','la','de','en','a','se','al'].includes(x));
+const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g,'ae').replace(/ø/g,'o').replace(/[^a-z0-9]+/g,' ').trim();
+const tokens = term => normalize(term).split(' ').filter(x=>x && !stopWords.includes(x));
 const contains = (text,words) => words.every(w=>text.includes(w));
 const searchEntries = indice.map(([name,url,category,words])=>({
   name,url,category, title:normalize(name), text:normalize([name,category,words].join(' '))
@@ -35,7 +35,9 @@ function renderResults(){
     return score(b)-score(a);
   }) : ['lenguaje-canino','paseo','problemas-comunes','razas','dudas','guardados'].map(s=>byUrl.get(s+'.html'));
   const description=document.createElement('p');
-  description.textContent=!raw?'Accesos rápidos':hits.length?hits.length+' coincidencia'+(hits.length===1?'':'s'):'Sin resultados. Prueba con «paseo», «miedo» o «cachorro».';
+  description.textContent=!raw?ui('Accesos rápidos','Quick links','Genveje'):
+    hits.length?hits.length+' '+(hits.length===1?ui('coincidencia','result','resultat'):ui('coincidencias','results','resultater')):
+    ui('Sin resultados. Prueba con «paseo», «miedo» o «cachorro».','No results. Try “walking”, “fear” or “puppy”.','Ingen resultater. Prøv »gåtur«, »frygt« eller »hvalp«.');
   description.setAttribute('role','status');
   results.replaceChildren(description);
   for(const entry of hits){
@@ -85,7 +87,8 @@ if(filter){
       el.hidden=!inGroup||!contains(text,words);if(!el.hidden)count++;
     }
     tags.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.group===selected)));
-    one('#status').textContent=count?count+' '+(directory?'raza':'guía')+(count>1?'s':''):'Sin resultados. Prueba con otra búsqueda o quita los filtros.';
+    one('#status').textContent=count?count+' '+(directory?(count===1?ui('raza','breed','race'):ui('razas','breeds','racer')):(count===1?ui('guía','guide','guide'):ui('guías','guides','guider'))):
+      ui('Sin resultados. Prueba con otra búsqueda o quita los filtros.','No results. Try a different search or clear the filters.','Ingen resultater. Prøv en anden søgning, eller nulstil filtrene.');
     one('.reset').hidden=!!count;
   }
   for(const tag of tags)tag.onclick=()=>{
@@ -99,7 +102,7 @@ if(filter){
 function reveal(){
   const target=document.getElementById(location.hash.slice(1));
   if(!target)return;
-  if(target.matches('details')){
+  if(target.matches('details:not(.language)')){
     if(target.hidden) resetFilters();
     target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
   }
@@ -121,10 +124,10 @@ function bookmarks(){
   if(save){
     const saved=list.includes(page);
     save.setAttribute('aria-pressed',String(saved));
-    save.innerHTML='<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bookmark'+(saved?'-check':'')+'"/></svg>'+(saved?'Guardado':'Guardar');
+    save.innerHTML='<svg class="icon" aria-hidden="true"><use href="'+code+'assets/icons.svg#bookmark'+(saved?'-check':'')+'"/></svg>'+(saved?ui('Guardado','Saved','Gemt'):ui('Guardar','Save','Gem'));
     save.onclick=()=>{
       if(store.set('lecturas',saved?list.filter(slug=>slug!==page):[...list,page]))bookmarks();
-      else save.textContent='Almacenamiento desactivado';
+      else save.textContent=ui('Almacenamiento desactivado','Storage unavailable','Lagring er slået fra');
     };
   }
   if(page==='guardados'){
@@ -137,7 +140,7 @@ bookmarks();window.addEventListener('pageshow',bookmarks);
 window.addEventListener('storage',bookmarks);
 if(one('#print'))one('#print').onclick=()=>window.print();
 if(one('#share'))one('#share').onclick=async()=>{
-  const url='https://jennerfeijoo.github.io/allkuyachana/';
-  try{await navigator.clipboard.writeText(url);one('#copied').textContent='Enlace copiado.'}
-  catch{one('#copied').textContent='Enlace para compartir: '+url}
+  const url='https://jennerfeijoo.github.io/allkuyachana/'+(language==='es'?'':language+'/');
+  try{await navigator.clipboard.writeText(url);one('#copied').textContent=ui('Enlace copiado.','Link copied.','Link kopieret.')}
+  catch{one('#copied').textContent=ui('Comparte este enlace. ','Share this link. ','Del dette link. ')+url}
 };
