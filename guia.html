@@ -1,144 +1,63 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Guía Completa | GuíaCanina Abierta</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .guide-card {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .guide-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-    </style>
-</head>
-<body class="bg-slate-50 text-slate-700">
-
-    <!-- Header y Navegación -->
-    <header class="bg-white/90 backdrop-blur-lg shadow-sm sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-bold text-slate-900">GuíaCanina</a>
-            <div class="hidden md:flex space-x-8 items-center">
-                <a href="guia.html" class="text-sky-600 font-semibold transition duration-300">La Guía</a>
-                <a href="blog.html" class="text-slate-600 hover:text-sky-600 font-medium transition duration-300">Blog Científico</a>
-                <a href="servicios.html" class="text-slate-600 hover:text-sky-600 font-medium transition duration-300">Mis Servicios</a>
-                <a href="sobre-mi.html" class="text-slate-600 hover:text-sky-600 font-medium transition duration-300">Sobre Mí</a>
-                <a href="apoyame.html" class="bg-emerald-500 text-white px-4 py-2 rounded-lg hover:bg-emerald-600 font-semibold transition duration-300 shadow">Apoya el Proyecto</a>
-            </div>
-            <button id="mobile-menu-button" class="md:hidden text-slate-800">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
-            </button>
-        </nav>
-        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-3">
-             <a href="guia.html" class="block text-sky-600 font-semibold">La Guía</a>
-             <a href="blog.html" class="block text-slate-600 hover:text-sky-600 font-medium">Blog Científico</a>
-             <a href="servicios.html" class="block text-slate-600 hover:text-sky-600 font-medium">Mis Servicios</a>
-             <a href="sobre-mi.html" class="block text-slate-600 hover:text-sky-600 font-medium">Sobre Mí</a>
-             <a href="apoyame.html" class="block bg-emerald-500 text-white px-4 py-2 rounded-lg text-center font-semibold hover:bg-emerald-600">Apoya el Proyecto</a>
-        </div>
-    </header>
-
-    <main>
-        <!-- Sección de Héroe -->
-        <section class="bg-white">
-            <div class="container mx-auto px-6 py-16 text-center">
-                <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">La Guía Completa para Entender a tu Perro</h1>
-                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">
-                    Un recurso abierto y en constante crecimiento, basado en ciencia y empatía. Explora nuestras guías para construir una relación más fuerte y feliz con tu compañero canino.
-                </p>
-            </div>
-        </section>
-
-        <!-- Sección de Guías -->
-        <section class="py-16 md:py-24">
-            <div class="container mx-auto px-6">
-                 <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">Pilares del Comportamiento y Aprendizaje</h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                    <!-- Tarjeta Guía: Lenguaje Canino -->
-                    <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">El Lenguaje Canino</h3>
-                        <p class="text-slate-600 mb-6 flex-grow">Aprende a interpretar las señales de calma, el lenguaje corporal y las vocalizaciones para entender qué te dice tu perro.</p>
-                        <a href="lenguaje-canino.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                    </div>
-
-                    <!-- Tarjeta Guía: Principios del Aprendizaje -->
-                    <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Bases del Aprendizaje</h3>
-                        <p class="text-slate-600 mb-6 flex-grow">Descubre cómo aprenden los perros. Entiende el condicionamiento clásico y operante para entrenar de forma más efectiva y amable.</p>
-                        <a href="principios-del-aprendizaje.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                    </div>
-
-                    <!-- Tarjeta Guía: Problemas Comunes -->
-                    <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Problemas de Comportamiento</h3>
-                        <p class="text-slate-600 mb-6 flex-grow">Una guía para entender y abordar las causas de la reactividad, la ansiedad por separación, los miedos y otros desafíos comunes.</p>
-                        <a href="problemas-comunes.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                    </div>
-
-                    <!-- Tarjeta Guía: Bienestar y Enriquecimiento -->
-                    <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Bienestar y Enriquecimiento</h3>
-                        <p class="text-slate-600 mb-6 flex-grow">Ideas y estrategias para enriquecer la vida de tu perro, fomentar su bienestar físico y emocional y prevenir problemas de conducta.</p>
-                        <a href="bienestar-enriquecimiento.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                    </div>
-
-                    <!-- Tarjeta Guía: Socialización -->
-                    <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Socialización del Cachorro</h3>
-                        <p class="text-slate-600 mb-6 flex-grow">La guía definitiva para socializar a tu cachorro de forma segura y positiva, sentando las bases de un adulto equilibrado y confiado.</p>
-                        <a href="socializacion.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                    </div>
-                </div>
-
-                <!-- Nueva Sección: Entrenamiento Avanzado -->
-                <div class="mt-20">
-                    <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">Entrenamiento Avanzado y Herramientas</h2>
-                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                         <!-- Tarjeta Guía: Clicker -->
-                        <div class="bg-white p-8 rounded-xl shadow-lg guide-card flex flex-col text-center">
-                            <h3 class="text-2xl font-bold text-slate-900 mb-2">Entrenamiento con Clicker</h3>
-                            <p class="text-slate-600 mb-6 flex-grow">Domina esta herramienta de precisión para una comunicación impecable con tu perro.</p>
-                            <a href="clicker-training.html" class="mt-auto bg-sky-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-700 transition duration-300">Leer Guía</a>
-                        </div>
-                         <!-- Tarjeta Guía: Placeholder -->
-                        <div class="bg-gray-200 p-8 rounded-xl flex flex-col text-center opacity-70">
-                            <h3 class="text-2xl font-bold text-slate-700 mb-2">Moldeado Libre (Shaping)</h3>
-                            <p class="text-slate-600 mb-6 flex-grow">Fomenta la creatividad y la capacidad de resolución de problemas de tu perro.</p>
-                            <span class="mt-auto bg-slate-400 text-white font-semibold py-3 px-6 rounded-lg cursor-not-allowed">Próximamente</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-800 text-slate-300">
-        <div class="container mx-auto px-6 py-12">
-           <!-- ... (footer content remains the same) ... -->
-        </div>
-    </footer>
-
-    <script>
-        // Script para el menú móvil
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-    </script>
-</body>
-</html>
-
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía canina · Allku Yachana</title><meta name="description" content="Elige un tema o encuentra una guía para lo que te preocupa hoy.">
+<link rel="canonical" href="https://jennerfeijoo.github.io/allkuyachana/guia.html">
+<link rel="icon" href="assets/allku.svg"><link rel="preload" href="assets/dm.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Guía canina · Allku Yachana"><meta property="og:description" content="Elige un tema o encuentra una guía para lo que te preocupa hoy."><meta property="og:image" content="https://jennerfeijoo.github.io/allkuyachana/images/amigo.webp">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/indice.js"></script><script defer src="assets/site.js"></script></head>
+<body data-page="guia"><a class="skip" href="#contenido-principal">Saltar al contenido</a>
+<header class="site"><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/allku.svg" width="48" height="48" alt="">Allku Yachana</a>
+<nav id="nav" aria-label="Principal">
+<a href="index.html">Inicio</a><div class="drop"><button id="topics-toggle" aria-expanded="false" aria-controls="topics-menu" class="active">Guía canina <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"/></svg></button>
+<div id="topics-menu" hidden><div><a href="guia.html?tema=lenguaje"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#messages-square"/></svg>Lenguaje canino</a><a href="guia.html?tema=aprendizaje"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#graduation-cap"/></svg>Entrenamiento</a><a href="guia.html?tema=conducta"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#brain"/></svg>Comportamiento</a><a href="guia.html?tema=cachorro"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#paw-print"/></svg>Cachorros</a><a href="guia.html?tema=problemas"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-help"/></svg>Problemas comunes</a><a href="guia.html?tema=trucos"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bone"/></svg>Trucos y juegos</a><a href="guia.html?tema=salud"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart-pulse"/></svg>Salud y cuidados</a><a href="guia.html?tema=razas"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#dog"/></svg>Razas y tipos</a><a href="guia.html?tema=familia"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#house"/></svg>Convivencia</a><a href="guia.html?tema=historia"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#hourglass"/></svg>Historia y evolución</a></div><a class="link" href="guia.html">Ver toda la guía <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"/></svg></a></div></div>
+<a href="razas.html">Razas</a><a href="curiosidades.html">Curiosidades</a><a href="blog.html">Blog</a><a href="sobre-mi.html">Sobre mí</a>
+<a class="small-only" href="guardados.html">Mis lecturas</a><a class="small-only" href="apoyame.html">Apoya el proyecto</a>
+</nav><div class="actions"><button aria-label="Buscar en la web" class="round" id="search-open"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"/></svg></button>
+<a class="btn small" href="apoyame.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#heart"/></svg> Apoyar</a>
+<button id="mobile" class="round small-only" aria-controls="nav" aria-expanded="false" aria-label="Menú de navegación"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button></div>
+</div></header><main id="contenido-principal"><div class="intro"><div class="wrap"><div><div class="kicker"><svg viewBox="0 0 40 38" class="paw" aria-hidden="true" fill="currentColor"><ellipse cx="6" cy="16" rx="4.5" ry="6.4" transform="rotate(-25 6 16)"/><ellipse cx="14.8" cy="7.5" rx="4.6" ry="6.6" transform="rotate(-12 14.8 7.5)"/><ellipse cx="26" cy="7.5" rx="4.6" ry="6.6" transform="rotate(12 26 7.5)"/><ellipse cx="34" cy="17" rx="4.5" ry="6.4" transform="rotate(25 34 17)"/><path d="M10 25Q20 5 30 25C37 34 30 39 22 35Q20 34 18 35C8 39 3 33 10 25"/></svg>Biblioteca abierta</div><h1>Guía canina</h1><p>Elige un tema o encuentra una guía para lo que te preocupa hoy.</p></div></div></div><section class="wrap listing">
+<div class="filter"><input type="search" id="filter" placeholder="Buscar por tema, palabra o pregunta…" aria-label="Buscar en la guía"><a class="link" href="guardados.html">Mis lecturas <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"/></svg></a></div>
+<div class="tags"><button data-group="all" aria-pressed="true">Todos los temas</button><button data-group="lenguaje">Lenguaje canino</button><button data-group="aprendizaje">Entrenamiento</button><button data-group="conducta">Comportamiento</button><button data-group="cachorro">Cachorros</button><button data-group="problemas">Problemas comunes</button><button data-group="trucos">Trucos y juegos</button><button data-group="salud">Salud y cuidados</button><button data-group="razas">Razas y tipos</button><button data-group="familia">Convivencia</button><button data-group="historia">Historia y evolución</button></div>
+<div id="status" role="status"></div><button hidden class="link reset">Quitar filtros</button>
+<div class="grid"><a class="card" data-slug="lenguaje-canino" data-topic="lenguaje" href="lenguaje-canino.html">
+<img src="images/lenguaje.webp" loading="lazy" alt=""><div><small>Lenguaje canino · 12 min</small><h3>Lenguaje canino</h3><p>Aprende a leer la cola, las orejas, la mirada y el movimiento en conjunto. Incluye situaciones reales y una lista de observación.</p></div></a><a class="card" data-slug="principios-del-aprendizaje" data-topic="aprendizaje" href="principios-del-aprendizaje.html">
+<img src="images/aprendizaje.webp" loading="lazy" alt=""><div><small>Entrenamiento · 8 min</small><h3>Cómo aprenden los perros</h3><p>Refuerzo, asociaciones, habituación y errores frecuentes al enseñar una habilidad.</p></div></a><a class="card" data-slug="problemas-comunes" data-topic="problemas" href="problemas-comunes.html">
+<img src="images/problemas.webp" loading="lazy" alt=""><div><small>Problemas comunes · 7 min</small><h3>Problemas de comportamiento</h3><p>Primeros pasos ante la ansiedad por separación, la reactividad con correa y la protección de recursos.</p></div></a><a class="card" data-slug="guia-del-cachorro" data-topic="cachorro" href="guia-del-cachorro.html">
+<img src="images/cachorro.webp" loading="lazy" alt=""><div><small>Cachorros · 4 min</small><h3>Los primeros días del cachorro</h3><p>Prepara su llegada, acompaña las primeras noches y organiza las salidas para hacer sus necesidades.</p></div></a><a class="card" data-slug="bienestar-enriquecimiento" data-topic="conducta" href="bienestar-enriquecimiento.html">
+<img src="images/sentidos.webp" loading="lazy" alt=""><div><small>Comportamiento · 6 min</small><h3>Bienestar y enriquecimiento ambiental</h3><p>Un plan semanal para ofrecer movimiento, exploración, descanso y decisiones propias.</p></div></a><a class="card" data-slug="socializacion" data-topic="cachorro" href="socializacion.html">
+<img src="images/juego.webp" loading="lazy" alt=""><div><small>Cachorros · 5 min</small><h3>Socializar sin agobiar</h3><p>Cómo presentar personas, sonidos y entornos nuevos al ritmo de tu cachorro.</p></div></a><a class="card" data-slug="clicker-training" data-topic="aprendizaje" href="clicker-training.html">
+<img src="images/aprendizaje.webp" loading="lazy" alt=""><div><small>Entrenamiento · 5 min</small><h3>Entrenamiento con clicker</h3><p>Usa un sonido breve para señalar un acierto. Practica la captura, el moldeado y la generalización.</p></div></a><a class="card" data-slug="etologia" data-topic="conducta" href="etologia.html">
+<img src="images/conducta.webp" loading="lazy" alt=""><div><small>Comportamiento · 2 min</small><h3>Etología para la vida diaria</h3><p>Por qué un perro escarba, persigue o se sacude. Aprende a registrar una conducta antes de interpretarla.</p></div></a><a class="card" data-slug="emociones" data-topic="conducta" href="emociones.html">
+<img src="images/problemas.webp" loading="lazy" alt=""><div><small>Comportamiento · 2 min</small><h3>Estrés, frustración y recuperación</h3><p>Aprende a distinguir activación de bienestar y a diseñar un paseo más fácil tras un día intenso.</p></div></a><a class="card" data-slug="instintos" data-topic="conducta" href="instintos.html">
+<img src="images/sentidos.webp" loading="lazy" alt=""><div><small>Comportamiento · 1 min</small><h3>Perseguir, cavar y masticar</h3><p>Qué aportan las conductas propias de la especie y cómo darles una salida compatible con la casa y el barrio.</p></div></a><a class="card" data-slug="pausa" data-topic="lenguaje" href="pausa.html">
+<img src="images/familia.webp" loading="lazy" alt=""><div><small>Lenguaje canino · 1 min</small><h3>¿Quiere que lo acaricies?</h3><p>Una prueba de pausa para reconocer cuándo seguir, cuándo cambiar y cuándo dejar espacio.</p></div></a><a class="card" data-slug="vocalizaciones" data-topic="lenguaje" href="vocalizaciones.html">
+<img src="images/lenguaje.webp" loading="lazy" alt=""><div><small>Lenguaje canino · 1 min</small><h3>Ladridos, aullidos y gruñidos</h3><p>Escucha qué pasa antes y después de cada sonido para entender mejor qué necesita tu perro.</p></div></a><a class="card" data-slug="paseo" data-topic="aprendizaje" href="paseo.html">
+<img src="images/conducta.webp" loading="lazy" alt=""><div><small>Entrenamiento · 1 min</small><h3>Pasear sin tirar de la correa</h3><p>Convierte avanzar y olfatear en premios. Empieza en una zona donde sea fácil mantener la correa floja.</p></div></a><a class="card" data-slug="llamada" data-topic="aprendizaje" href="llamada.html">
+<img src="images/juego.webp" loading="lazy" alt=""><div><small>Entrenamiento · 1 min</small><h3>Una llamada que merece la pena</h3><p>Construye un «ven» fiable con juegos en casa y aumenta la distancia de forma segura.</p></div></a><a class="card" data-slug="basicos" data-topic="aprendizaje" href="basicos.html">
+<img src="images/aprendizaje.webp" loading="lazy" alt=""><div><small>Entrenamiento · 1 min</small><h3>Sentarse, tumbarse y esperar</h3><p>Tres habilidades de uso cotidiano sin empujar, inmovilizar ni repetir órdenes.</p></div></a><a class="card" data-slug="moldeado" data-topic="aprendizaje" href="moldeado.html">
+<img src="images/trucos.webp" loading="lazy" alt=""><div><small>Entrenamiento · 1 min</small><h3>Moldeado libre paso a paso</h3><p>Enseña a tocar una diana premiando pequeños avances sin guiar físicamente al perro.</p></div></a><a class="card" data-slug="trucos" data-topic="trucos" href="trucos.html">
+<img src="images/trucos.webp" loading="lazy" alt=""><div><small>Trucos y juegos · 2 min</small><h3>Seis trucos para practicar en casa</h3><p>Del toque de mano a guardar juguetes. Elige una habilidad, usa suelo antideslizante y termina con un acierto.</p></div></a><a class="card" data-slug="juegos" data-topic="trucos" href="juegos.html">
+<img src="images/sentidos.webp" loading="lazy" alt=""><div><small>Trucos y juegos · 1 min</small><h3>Juegos de olfato para días de lluvia</h3><p>Tres búsquedas sencillas que puedes adaptar al espacio disponible y a la experiencia de tu perro.</p></div></a><a class="card" data-slug="deportes" data-topic="trucos" href="deportes.html">
+<img src="images/conducta.webp" loading="lazy" alt=""><div><small>Trucos y juegos · 1 min</small><h3>Deportes y actividades en pareja</h3><p>Rastreo, canicross, agility, habilidades y cobro. Una guía para elegir por disfrute y capacidad física.</p></div></a><a class="card" data-slug="miedos" data-topic="problemas" href="miedos.html">
+<img src="images/problemas.webp" loading="lazy" alt=""><div><small>Problemas comunes · 1 min</small><h3>Miedo a los petardos y las tormentas</h3><p>Prepara un refugio y reconoce los momentos en los que conviene buscar ayuda.</p></div></a><a class="card" data-slug="soledad" data-topic="problemas" href="soledad.html">
+<img src="images/problemas.webp" loading="lazy" alt=""><div><small>Problemas comunes · 1 min</small><h3>Aprender a quedarse solo</h3><p>Cómo usar una grabación para distinguir una espera tranquila de un episodio de angustia.</p></div></a><a class="card" data-slug="visitas" data-topic="problemas" href="visitas.html">
+<img src="images/familia.webp" loading="lazy" alt=""><div><small>Problemas comunes · 1 min</small><h3>Saltos, ladridos y visitas en casa</h3><p>Organiza la entrada para que un saludo tranquilo sea posible y nadie tenga que sujetar al perro por el collar.</p></div></a><a class="card" data-slug="higiene" data-topic="problemas" href="higiene.html">
+<img src="images/cachorro.webp" loading="lazy" alt=""><div><small>Problemas comunes · 1 min</small><h3>Cuando vuelve a hacer pis en casa</h3><p>Separa el aprendizaje, el marcaje y las posibles causas médicas con un registro sencillo.</p></div></a><a class="card" data-slug="adolescentes" data-topic="cachorro" href="adolescentes.html">
+<img src="images/conducta.webp" loading="lazy" alt=""><div><small>Cachorros · 1 min</small><h3>De la adolescencia a la madurez</h3><p>Por qué vuelve a costarle la llamada y qué hacer cuando el mundo exterior gana atractivo.</p></div></a><a class="card" data-slug="mayores" data-topic="salud" href="mayores.html">
+<img src="images/problemas.webp" loading="lazy" alt=""><div><small>Salud y cuidados · 1 min</small><h3>Cuidar a un perro mayor</h3><p>Ajusta el juego, la casa y el paseo a cambios de movilidad, percepción y descanso.</p></div></a><a class="card" data-slug="alimentacion" data-topic="salud" href="alimentacion.html">
+<img src="images/aprendizaje.webp" loading="lazy" alt=""><div><small>Salud y cuidados · 1 min</small><h3>Alimentación y premios</h3><p>Cómo leer una etiqueta, organizar las raciones y convertir parte de la comida en oportunidades de aprendizaje.</p></div></a><a class="card" data-slug="prevencion" data-topic="salud" href="prevencion.html">
+<img src="images/salud.webp" loading="lazy" alt=""><div><small>Salud y cuidados · 1 min</small><h3>Salud preventiva y señales de alarma</h3><p>Prepara la consulta, reconoce urgencias y evita errores ante una posible intoxicación.</p></div></a><a class="card" data-slug="cuidados" data-topic="salud" href="cuidados.html">
+<img src="images/familia.webp" loading="lazy" alt=""><div><small>Salud y cuidados · 1 min</small><h3>Cepillado, patas y visitas a la clínica</h3><p>Entrena cuidados cooperativos con una señal sencilla para pedir una pausa.</p></div></a><a class="card" data-slug="adopcion" data-topic="familia" href="adopcion.html">
+<img src="images/familia.webp" loading="lazy" alt=""><div><small>Convivencia · 1 min</small><h3>Adoptar y acompañar la adaptación</h3><p>Preguntas para el refugio, preparación de la casa y un plan flexible para las primeras semanas.</p></div></a><a class="card" data-slug="convivencia" data-topic="familia" href="convivencia.html">
+<img src="images/juego.webp" loading="lazy" alt=""><div><small>Convivencia · 1 min</small><h3>Niños, perros y otros animales</h3><p>Cómo preparar zonas de descanso, encuentros tranquilos y separaciones seguras en casa.</p></div></a><a class="card" data-slug="historia" data-topic="historia" href="historia.html">
+<img src="images/historia.webp" loading="lazy" alt=""><div><small>Historia y evolución · 1 min</small><h3>Del lobo ancestral al perro de casa</h3><p>Qué cuentan la arqueología y el ADN antiguo sobre miles de años de convivencia.</p></div></a><a class="card" data-slug="tipos" data-topic="razas" href="tipos.html">
+<img src="images/razas.webp" loading="lazy" alt=""><div><small>Razas y tipos · 2 min</small><h3>Razas, tipos y perros mestizos</h3><p>Cómo interpretar los diez grupos de la FCI y hacer mejores preguntas antes de convivir con un perro.</p></div></a></div>
+<div class="guide-links"><a class="btn outline" href="razas.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#dog"/></svg> Directorio de razas</a><a class="btn outline" href="dudas.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#messages-square"/></svg> Dudas comunes</a><a class="btn outline" href="glosario.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book-open"/></svg> Glosario</a><a class="btn " href="test.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-play"/></svg> Hacer el test</a></div></section></main>
+<footer class="end"><div class="wrap"><div class="foot-grid">
+<div><a class="brand" href="index.html"><img src="assets/allku.svg" width="48" height="48" alt="">Allku Yachana</a><p>Educación canina en español, abierta a todas las familias.</p></div>
+<div><strong>Aprender</strong><a href="guia.html">Guía canina</a><a href="razas.html">Directorio de razas</a><a href="test.html">Test canino</a><a href="guardados.html">Mis lecturas</a></div>
+<div><strong>Consultar</strong><a href="dudas.html">Preguntas frecuentes</a><a href="glosario.html">Glosario</a><a href="prevencion.html">Salud y urgencias</a><a href="servicios.html">Ayuda profesional</a></div>
+<div><strong>El proyecto</strong><a href="sobre-mi.html">Sobre mí</a><a href="blog.html">Blog científico</a><a href="fuentes.html">Bibliografía y créditos</a><a href="apoyame.html">Apoyar</a></div>
+</div><div class="legal"><span>© Allku Yachana</span><span>Información educativa. Ante dudas de salud, consulta con tu veterinario.</span></div></div></footer>
+<dialog id="search" aria-label="Buscar en Allku Yachana"><div class="searchline"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"/></svg><input type="search" id="query" placeholder="Buscar guías, razas, preguntas…" aria-label="Término de búsqueda" autofocus><button class="round" aria-label="Cerrar buscador" id="close"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x"/></svg></button></div><div class="results" id="results"></div></dialog></body></html>
